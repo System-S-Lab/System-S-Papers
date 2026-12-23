@@ -1,0 +1,290 @@
+{
+  "window": {
+    "start": "2017-01-01",
+    "end": "2026-12-11"
+  },
+  "openalex_lncs_source_id": "S106296714",
+  "preprint_policy": {
+    "source": "arXiv",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "window": {
+      "start": "2025-01-01",
+      "end": "2026-12-11"
+    },
+    "min_citations_at_cutoff": 5
+  },
+  "venues": [
+    {
+      "name": "IEEE TSE",
+      "discipline": "SE",
+      "type": "journal",
+      "openalex_source_id": "S8351582"
+    },
+    {
+      "name": "ACM TOSEM",
+      "discipline": "SE",
+      "type": "journal",
+      "openalex_source_id": "S142627899"
+    },
+    {
+      "name": "ICSE",
+      "discipline": "SE",
+      "type": "conference",
+      "openalex_source_id": "S4306419566"
+    },
+    {
+      "name": "SEAMS",
+      "discipline": "SE",
+      "type": "conference",
+      "openalex_source_id": "S4306420299"
+    },
+    {
+      "name": "FSE",
+      "discipline": "SE",
+      "type": "conference",
+      "openalex_source_id": "S4404663975"
+    },
+    {
+      "name": "ASE",
+      "discipline": "SE",
+      "type": "conference",
+      "openalex_source_id": "S4363608212"
+    },
+    {
+      "name": "ISSTA",
+      "discipline": "SE",
+      "type": "conference",
+      "openalex_source_id": "S7407085879"
+    },
+    {
+      "name": "CAV",
+      "discipline": "Formal Methods",
+      "type": "conference",
+      "openalex_source_id": "S106296714",
+      "lncs_container_regex": "Computer Aided Verification"
+    },
+    {
+      "name": "TACAS",
+      "discipline": "Formal Methods",
+      "type": "conference",
+      "openalex_source_id": "S106296714",
+      "lncs_container_regex": "Tools and Algorithms for the Construction and Analysis"
+    },
+    {
+      "name": "FM",
+      "discipline": "Formal Methods",
+      "type": "conference",
+      "openalex_source_id": "S106296714",
+      "lncs_container_regex": "Formal Methods"
+    },
+    {
+      "name": "RV",
+      "discipline": "Formal Methods",
+      "type": "conference",
+      "openalex_source_id": "S106296714",
+      "lncs_container_regex": "Runtime Verification"
+    },
+    {
+      "name": "HSCC",
+      "discipline": "Formal Methods",
+      "type": "conference",
+      "openalex_source_id": "S4306418916"
+    },
+    {
+      "name": "ACM TCPS",
+      "discipline": "Security/CPS",
+      "type": "journal",
+      "openalex_source_id": "S2506189754"
+    },
+    {
+      "name": "IEEE S&P",
+      "discipline": "Security/CPS",
+      "type": "conference",
+      "openalex_source_id": "S4210233669"
+    },
+    {
+      "name": "ACM CCS",
+      "discipline": "Security/CPS",
+      "type": "conference",
+      "openalex_source_id": "S4393917527"
+    },
+    {
+      "name": "USENIX Security",
+      "discipline": "Security/CPS",
+      "type": "conference",
+      "openalex_source_id": "S4306421123"
+    },
+    {
+      "name": "NDSS",
+      "discipline": "Security/CPS",
+      "type": "conference",
+      "openalex_source_id": "S4306420590"
+    },
+    {
+      "name": "ACM/IEEE ICCPS",
+      "discipline": "Security/CPS",
+      "type": "conference",
+      "openalex_source_id": "S7407086865"
+    },
+    {
+      "name": "IEEE/IFIP DSN",
+      "discipline": "Security/CPS",
+      "type": "conference",
+      "openalex_source_id": "S4393917465"
+    },
+    {
+      "name": "AIJ",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "journal",
+      "openalex_source_id": "S196139623"
+    },
+    {
+      "name": "NeurIPS",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4363606243"
+    },
+    {
+      "name": "ICML",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4306419644"
+    },
+    {
+      "name": "ICLR",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4306419637"
+    },
+    {
+      "name": "AAAI",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4210191458"
+    },
+    {
+      "name": "IJCAI",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4306419999"
+    },
+    {
+      "name": "CVPR",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4210176548"
+    },
+    {
+      "name": "ICCV",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4306419272"
+    },
+    {
+      "name": "ECCV",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S106296714",
+      "lncs_container_regex": "European Conference on Computer Vision|ECCV"
+    },
+    {
+      "name": "ACL",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4393915740"
+    },
+    {
+      "name": "EMNLP",
+      "discipline": "AI/ML/CV/NLP",
+      "type": "conference",
+      "openalex_source_id": "S4363608991"
+    },
+    {
+      "name": "IEEE T-RO",
+      "discipline": "Robotics",
+      "type": "journal",
+      "openalex_source_id": "S144620930"
+    },
+    {
+      "name": "IJRR",
+      "discipline": "Robotics",
+      "type": "journal",
+      "openalex_source_id": "S73484101"
+    },
+    {
+      "name": "Science Robotics",
+      "discipline": "Robotics",
+      "type": "journal",
+      "openalex_source_id": "S2764625194"
+    },
+    {
+      "name": "IEEE RA-L",
+      "discipline": "Robotics",
+      "type": "journal",
+      "openalex_source_id": "S4210169774"
+    },
+    {
+      "name": "ICRA",
+      "discipline": "Robotics",
+      "type": "conference",
+      "openalex_source_id": "S4210217939"
+    },
+    {
+      "name": "IROS",
+      "discipline": "Robotics",
+      "type": "conference",
+      "openalex_source_id": "S4393918188"
+    },
+    {
+      "name": "RSS",
+      "discipline": "Robotics",
+      "type": "conference",
+      "openalex_source_id": "S4306420803"
+    },
+    {
+      "name": "CoRL",
+      "discipline": "Robotics",
+      "type": "conference",
+      "openalex_source_id": "S4306506823"
+    },
+    {
+      "name": "Automatica",
+      "discipline": "Control",
+      "type": "journal",
+      "openalex_source_id": "S51360982"
+    },
+    {
+      "name": "IEEE TAC",
+      "discipline": "Control",
+      "type": "journal",
+      "openalex_source_id": "S184954342"
+    },
+    {
+      "name": "IEEE TCST",
+      "discipline": "Control",
+      "type": "journal",
+      "openalex_source_id": "S178114021"
+    },
+    {
+      "name": "IEEE L-CSS",
+      "discipline": "Control",
+      "type": "journal",
+      "openalex_source_id": "S4210179624"
+    },
+    {
+      "name": "IEEE CDC",
+      "discipline": "Control",
+      "type": "conference",
+      "openalex_source_id": "S4306419376"
+    },
+    {
+      "name": "ACC",
+      "discipline": "Control",
+      "type": "conference",
+      "openalex_source_id": "S4306417572"
+    }
+  ]
+}

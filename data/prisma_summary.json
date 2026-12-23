@@ -1,0 +1,134 @@
+{
+  "cutoff_date": "2026-12-11",
+  "window": "2017-01-01..2026-12-11",
+  "disciplines": 6,
+  "whitelisted_venues": 44,
+  "stage1": {
+    "unique_records_after_ec1": 2773,
+    "excluded_ec2_to_ec8": 2326,
+    "excluded_by_rule": {
+      "EC6_ordinary_planning_slam": 1664,
+      "EC4_non_physical": 399,
+      "EC8_task_only_recovery": 112,
+      "EC7_offline_only": 98,
+      "EC3_surveys": 25,
+      "EC2_venue_or_citation": 16,
+      "EC5_pure_cyber": 12
+    },
+    "admitted_deep": 171,
+    "admitted_ec9": 276
+  },
+  "stage2_snowballing": {
+    "round1": {
+      "backward_raw": 6241,
+      "backward_unique_new": 4201,
+      "forward_raw": 9234,
+      "admitted": 37
+    },
+    "round2": {
+      "backward_raw": 1605,
+      "backward_unique_new": 934,
+      "forward_raw": 5187,
+      "admitted": 3
+    },
+    "round3": {
+      "backward_raw": 148,
+      "backward_unique_new": 69,
+      "forward_raw": 205,
+      "admitted": 0
+    },
+    "total_admitted": 40
+  },
+  "stage3_toc_scan": {
+    "admitted": 6,
+    "venues_scanned": [
+      "ICSE 2026",
+      "IEEE RA-L 2025",
+      "RSS 2025",
+      "CoRL 2026",
+      "IJCAI 2026",
+      "IROS 2026"
+    ]
+  },
+  "totals": {
+    "qualified_total": 493,
+    "methodology_total": 478,
+    "benchmarks_total": 15,
+    "deep_analysis_total": 217,
+    "deep_methodology": 202,
+    "ec9_total": 276,
+    "peer_reviewed_total": 477,
+    "peer_reviewed_deep": 201
+  },
+  "by_layer_full": {
+    "SS0": 241,
+    "SS1": 167,
+    "SS2": 70,
+    "B": 15
+  },
+  "by_layer_deep": {
+    "SS0": 79,
+    "SS1": 68,
+    "SS2": 55,
+    "B": 15
+  },
+  "by_layer_ec9": {
+    "SS0": 162,
+    "SS1": 99,
+    "SS2": 15
+  },
+  "by_year_full": {
+    "2017": 12,
+    "2018": 7,
+    "2019": 13,
+    "2020": 31,
+    "2021": 36,
+    "2022": 28,
+    "2023": 67,
+    "2024": 79,
+    "2025": 107,
+    "2026": 113
+  },
+  "by_year_deep": {
+    "2017": 5,
+    "2018": 4,
+    "2019": 5,
+    "2020": 9,
+    "2021": 16,
+    "2022": 10,
+    "2023": 25,
+    "2024": 24,
+    "2025": 46,
+    "2026": 73
+  },
+  "by_year_ec9": {
+    "2017": 7,
+    "2018": 3,
+    "2019": 8,
+    "2020": 22,
+    "2021": 20,
+    "2022": 18,
+    "2023": 42,
+    "2024": 55,
+    "2025": 61,
+    "2026": 40
+  },
+  "by_discipline_full": {
+    "Robotics": 212,
+    "AI/ML/CV/NLP": 31,
+    "SE": 10,
+    "Security/CPS": 7,
+    "Control": 203,
+    "Preprint": 16,
+    "Formal Methods": 14
+  },
+  "by_discipline_deep": {
+    "Robotics": 120,
+    "AI/ML/CV/NLP": 31,
+    "SE": 10,
+    "Security/CPS": 7,
+    "Control": 19,
+    "Preprint": 16,
+    "Formal Methods": 14
+  }
+}

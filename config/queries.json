@@ -1,0 +1,193 @@
+[
+  {
+    "id": "Q01",
+    "backend": "openalex",
+    "scope": "Robotics (8 venues, SS0)",
+    "venues": [
+      "IEEE T-RO",
+      "IJRR",
+      "Science Robotics",
+      "IEEE RA-L",
+      "ICRA",
+      "IROS",
+      "RSS",
+      "CoRL"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"safety filter\" OR \"safety shield\" OR \"safety guardrail\" OR \"safety specification\" OR \"runtime monitoring\" OR \"runtime verification\" OR \"failure detection\" OR \"anomaly detection\" OR \"control barrier function\" OR \"safety editor\")"
+  },
+  {
+    "id": "Q02",
+    "backend": "openalex",
+    "scope": "Robotics (8 venues, SS1)",
+    "venues": [
+      "IEEE T-RO",
+      "IJRR",
+      "Science Robotics",
+      "IEEE RA-L",
+      "ICRA",
+      "IROS",
+      "RSS",
+      "CoRL"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"failure prediction\" OR \"risk prediction\" OR \"conformal prediction\" OR \"Hamilton-Jacobi\" OR \"reachable set\" OR \"backup controller\" OR \"safety-critical\" OR \"world model\" OR \"safe exploration\") AND (\"safety\" OR \"safe\" OR \"collision\" OR \"hazard\" OR \"failure\")"
+  },
+  {
+    "id": "Q03",
+    "backend": "openalex",
+    "scope": "Robotics (8 venues, SS2/Benchmarks)",
+    "venues": [
+      "IEEE T-RO",
+      "IJRR",
+      "Science Robotics",
+      "IEEE RA-L",
+      "ICRA",
+      "IROS",
+      "RSS",
+      "CoRL"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"failure recovery\" OR \"safe recovery\" OR \"recovery policy\" OR \"fault-tolerant control\" OR \"plan repair\" OR \"human takeover\" OR \"shared control\" OR \"safety benchmark\" OR \"red teaming\")"
+  },
+  {
+    "id": "Q04",
+    "backend": "openalex",
+    "scope": "AI/ML/CV/NLP (11 venues, incl. ECCV)",
+    "venues": [
+      "AIJ",
+      "NeurIPS",
+      "ICML",
+      "ICLR",
+      "AAAI",
+      "IJCAI",
+      "CVPR",
+      "ICCV",
+      "ECCV",
+      "ACL",
+      "EMNLP"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"robot\" OR \"embodied\" OR \"vision-language-action\" OR \"VLA\" OR \"manipulation\" OR \"autonomous\") AND (\"safety filter\" OR \"safety shield\" OR \"guardrail\" OR \"failure detection\" OR \"failure recovery\" OR \"conformal\" OR \"world model\" OR \"safety benchmark\" OR \"red teaming\")"
+  },
+  {
+    "id": "Q05",
+    "backend": "openalex",
+    "scope": "Software Engineering (7 venues)",
+    "venues": [
+      "IEEE TSE",
+      "ACM TOSEM",
+      "ICSE",
+      "SEAMS",
+      "FSE",
+      "ASE",
+      "ISSTA"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"robot\" OR \"autonomous\" OR \"UAV\" OR \"cyber-physical\" OR \"embodied\" OR \"self-adaptive\") AND (\"runtime verification\" OR \"runtime monitoring\" OR \"runtime enforcement\" OR \"safety specification\" OR \"safety contract\" OR \"failure recovery\" OR \"graceful degradation\")"
+  },
+  {
+    "id": "Q06",
+    "backend": "openalex",
+    "scope": "Security/CPS (7 venues)",
+    "venues": [
+      "ACM TCPS",
+      "IEEE S&P",
+      "ACM CCS",
+      "USENIX Security",
+      "NDSS",
+      "ACM/IEEE ICCPS",
+      "IEEE/IFIP DSN"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"robot\" OR \"drone\" OR \"UAV\" OR \"autonomous\" OR \"embodied\") AND (\"runtime assurance\" OR \"Simplex\" OR \"physical invariant\" OR \"safety filter\" OR \"safety shield\" OR \"runtime verification\" OR \"fault recovery\")"
+  },
+  {
+    "id": "Q07",
+    "backend": "openalex",
+    "scope": "Control Flagships (Automatica, IEEE TAC)",
+    "venues": [
+      "Automatica",
+      "IEEE TAC"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"robot\" OR \"autonomous\" OR \"quadrotor\" OR \"manipulator\") AND (\"safety filter\" OR \"control barrier function\" OR \"Hamilton-Jacobi\" OR \"backup\" OR \"runtime assurance\" OR \"fault-tolerant\")"
+  },
+  {
+    "id": "Q08",
+    "backend": "openalex",
+    "scope": "Cross-Venue Safety Benchmarks (all 44 venues)",
+    "venues": "ALL",
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"embodied\" OR \"robot\" OR \"VLA\") AND (\"safety benchmark\" OR \"physical red teaming\" OR \"hazardous instructions\" OR \"unsafe behavior\" OR \"safety evaluation\")"
+  },
+  {
+    "id": "Q09",
+    "backend": "arxiv",
+    "scope": "arXiv cs.RO/cs.AI Preprints (SS0/SS1/Benchmarks)",
+    "venues": [
+      "arXiv"
+    ],
+    "date_from": "2025-01-01",
+    "date_to": "2026-12-11",
+    "query": "(cat:cs.RO OR cat:cs.AI) AND (all:\"vision-language-action\" OR all:\"VLA\" OR all:\"embodied\" OR all:\"world-action\") AND (all:\"safety filter\" OR all:\"guardrail\" OR all:\"runtime monitoring\" OR all:\"failure detection\" OR all:\"failure prediction\" OR all:\"safety benchmark\" OR all:\"red teaming\") AND submittedDate:[202501010000 TO 202612112359]"
+  },
+  {
+    "id": "Q10",
+    "backend": "arxiv",
+    "scope": "arXiv cs.RO/cs.AI Preprints (SS2)",
+    "venues": [
+      "arXiv"
+    ],
+    "date_from": "2025-01-01",
+    "date_to": "2026-12-11",
+    "query": "(cat:cs.RO OR cat:cs.AI) AND (all:\"vision-language-action\" OR all:\"VLA\" OR all:\"embodied\" OR all:\"robotic manipulation\") AND (all:\"failure recovery\" OR all:\"safe recovery\" OR all:\"backtracking\" OR all:\"rewind\" OR all:\"plan repair\" OR all:\"self-correcting\") AND submittedDate:[202501010000 TO 202612112359]"
+  },
+  {
+    "id": "Q11",
+    "backend": "openalex",
+    "scope": "Formal Methods & RV (CAV, TACAS, FM, RV, HSCC)",
+    "venues": [
+      "CAV",
+      "TACAS",
+      "FM",
+      "RV",
+      "HSCC"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"robot\" OR \"autonomous\" OR \"UAV\" OR \"cyber-physical\" OR \"vehicle\" OR \"embodied\") AND (\"runtime verification\" OR \"runtime monitoring\" OR \"runtime enforcement\" OR \"safety shield\" OR \"safety net\" OR \"signal temporal logic\" OR \"reachability\")"
+  },
+  {
+    "id": "Q12",
+    "backend": "openalex",
+    "scope": "Control Journals (IEEE TCST, IEEE L-CSS)",
+    "venues": [
+      "IEEE TCST",
+      "IEEE L-CSS"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"robot\" OR \"manipulator\" OR \"quadrotor\" OR \"humanoid\" OR \"soft robot\" OR \"autonomous\") AND (\"safety filter\" OR \"control barrier function\" OR \"reachable set\" OR \"occlusion-aware\" OR \"fault-tolerant\" OR \"temporal logic\")"
+  },
+  {
+    "id": "Q13",
+    "backend": "openalex",
+    "scope": "Control Conferences (IEEE CDC, ACC)",
+    "venues": [
+      "IEEE CDC",
+      "ACC"
+    ],
+    "date_from": "2017-01-01",
+    "date_to": "2026-12-11",
+    "query": "(\"robot\" OR \"manipulator\" OR \"quadrotor\" OR \"humanoid\" OR \"multi-robot\" OR \"autonomous\") AND (\"safety filter\" OR \"control barrier function\" OR \"conformal\" OR \"failure recovery\" OR \"reachability\" OR \"safe control\")"
+  }
+]
