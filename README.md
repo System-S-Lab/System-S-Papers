@@ -6,11 +6,15 @@ This repository contains the retrieval configuration, collection and snowballing
 
 The review covers literature published between **January 1, 2017** and **December 11, 2026** across 44 fixed flagship venues in six disciplines plus a citation-gated 2025-2026 arXiv preprint stratum. The archived dataset contains **493 qualified studies** (478 methodology papers and 15 safety benchmarks), partitioned into **217 non-redundant studies** for per-module architectural synthesis and **276 full-text-verified homogeneous control variants (EC9)** retained in all global statistics.
 
+- **Browse all 217 reviewed papers (with exact survey citation numbers `[N]` and official links):** [PAPERS.md](PAPERS.md)
+- **Import complete BibTeX (275 entries):** [data/references.bib](data/references.bib)
+
 ## Repository Structure
 
 ```text
 .
 ├── README.md                       # Reproduction instructions (this file)
+├── PAPERS.md                       # Curated index of all 217 deep-analysis papers mapped to survey [N]
 ├── PROTOCOL.md                     # Full venue whitelist, queries, IC/EC rules, and codebook
 ├── config/
 │   ├── venues.json                 # 44 flagship venues (OpenAlex source IDs + Crossref LNCS rules)
@@ -21,9 +25,10 @@ The review covers literature published between **January 1, 2017** and **Decembe
 │   ├── snowball.py                 # Stage 2: Bidirectional citation snowballing on OpenAlex
 │   └── verify_corpus.py            # Offline verification of all paper statistics and PRISMA counts
 └── data/
-    ├── corpus_493.json             # Complete structured coding for all 493 qualified studies
-    ├── deep_corpus_217.csv         # CSV index of the 217 deep-analysis studies
+    ├── corpus_493.json             # Complete structured coding for all 493 qualified studies (with ref_num)
+    ├── deep_corpus_217.csv         # CSV index of all 217 deep-analysis studies sorted by survey [N]
     ├── ec9_corpus_276.csv          # CSV index of the 276 EC9 geometric/classical-control variants
+    ├── references.bib              # Clean 275-entry BibTeX file matching the published manuscript
     ├── screening_audit_stage1.csv  # Example Stage-1 screening decisions with rule codes and rationales
     └── prisma_summary.json         # Frozen PRISMA-2020 and distribution counts (cutoff 2026-12-11)
 ```

@@ -52,6 +52,9 @@ def main() -> int:
     assert len(corpus) == summary["totals"]["qualified_total"] == 493
     assert len(deep) == len(deep_csv) == summary["totals"]["deep_analysis_total"] == 217
     assert len(ec9) == len(ec9_csv) == summary["totals"]["ec9_total"] == 276
+    assert len({r["ref_num"] for r in deep if r.get("ref_num")}) == 217
+    assert all(r.get("url") for r in deep)
+    assert [int(r["ref_num"]) for r in deep_csv] == sorted(r["ref_num"] for r in deep)
     assert len(method) == summary["totals"]["methodology_total"] == 478
     assert len(deep_method) == summary["totals"]["deep_methodology"] == 202
     assert len(benchmarks) == summary["totals"]["benchmarks_total"] == 15
