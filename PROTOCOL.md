@@ -59,7 +59,7 @@ Springer LNCS venues (ECCV, CAV, TACAS, FM, RV) share OpenAlex source ID `S10629
 - **EC9 (Homogeneous control pool, retained globally):** Qualified study routed out of per-module prose to avoid repetition if and only if all three conditions hold:
   1. Belongs to a saturated geometric-control or classical actuator-FTC lineage (CBF-QP, Hamilton-Jacobi reachability, tube/robust MPC, or classical linear/adaptive actuator FTC).
   2. Operates strictly within a single control layer (SS0/SS1 geometric invariance or SS2-B parametric actuator accommodation) without foundation models, semantic perception, temporal-logic diagnosis, or cross-layer orchestration.
-  3. Its methodological class already has at least 10 deep-analysis exemplars in the corresponding section.
+  3. Its broad methodological class (evaluated at the subcategory-lineage level, such as all deep SS0-B CBF filters, SS1-B/C reachability/MPC shields, or SS2-B physical fault-recovery studies rather than narrower table display rows) already has at least 10 deep-analysis exemplars selected for architectural diversity.
 
 *Note on the 15 SS2 EC9 papers:* These 15 classical actuator-FTC papers (5 ACC, 5 IEEE CDC, 4 IEEE TCST, 1 IEEE L-CSS) actively reconfigure control allocation after rotor or joint actuator loss (satisfying the proactive SS2-B definition) while following saturated single-layer parametric FTC templates already covered by deep SS2-B exemplars.
 
