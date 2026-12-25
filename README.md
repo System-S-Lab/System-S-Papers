@@ -7,30 +7,32 @@ This repository contains the retrieval configuration, collection and snowballing
 The review covers literature published between **January 1, 2017** and **December 11, 2026** across 44 fixed flagship venues in six disciplines plus a citation-gated 2025-2026 arXiv preprint stratum. The archived dataset contains **493 qualified studies** (478 methodology papers and 15 safety benchmarks), partitioned into **217 non-redundant studies** for per-module architectural synthesis and **276 full-text-verified homogeneous control variants (EC9)** retained in all global statistics.
 
 - **Browse all 217 reviewed papers (with exact survey citation numbers `[N]` and official links):** [PAPERS.md](PAPERS.md)
-- **Import complete BibTeX (275 entries):** [data/references.bib](data/references.bib)
+- **Inspect complete 2,773-record Stage-1 screening log:** [data/stage1_screening_log_2773.csv](data/stage1_screening_log_2773.csv)
+- **Import complete BibTeX (276 entries, including PRISMA 2020):** [data/references.bib](data/references.bib)
 
 ## Repository Structure
 
 ```text
 .
-├── README.md                       # Reproduction instructions (this file)
-├── PAPERS.md                       # Curated index of all 217 deep-analysis papers mapped to survey [N]
-├── PROTOCOL.md                     # Full venue whitelist, queries, IC/EC rules, and codebook
+├── README.md                                  # Reproduction instructions (this file)
+├── PAPERS.md                                  # Curated index of all 217 deep-analysis papers mapped to survey [N]
+├── PROTOCOL.md                                # Full venue whitelist, queries, IC/EC rules, and codebook
 ├── config/
-│   ├── venues.json                 # 44 flagship venues (OpenAlex source IDs + Crossref LNCS rules)
-│   └── queries.json                # 13 Boolean query families (Q01-Q13)
+│   ├── venues.json                            # 44 flagship venues (OpenAlex source IDs + Crossref LNCS rules)
+│   └── queries.json                           # 13 Boolean query families (Q01-Q13)
 ├── scripts/
-│   ├── retrieve.py                 # Stage 1: Query OpenAlex, Crossref (LNCS), and arXiv
-│   ├── deduplicate.py              # Stage 1: EC1 deduplication and screening sheet export
-│   ├── snowball.py                 # Stage 2: Bidirectional citation snowballing on OpenAlex
-│   └── verify_corpus.py            # Offline verification of all paper statistics and PRISMA counts
+│   ├── retrieve.py                            # Stage 1: Query OpenAlex, Crossref (LNCS), and arXiv
+│   ├── deduplicate.py                         # Stage 1: EC1 deduplication and screening sheet export
+│   ├── snowball.py                            # Stage 2: Bidirectional citation snowballing on OpenAlex (cursor-paginated)
+│   └── verify_corpus.py                       # Offline verification of all 2,773 screening records and PRISMA counts
 └── data/
-    ├── corpus_493.json             # Complete structured coding for all 493 qualified studies (with ref_num)
-    ├── deep_corpus_217.csv         # CSV index of all 217 deep-analysis studies sorted by survey [N]
-    ├── ec9_corpus_276.csv          # CSV index of the 276 EC9 geometric/classical-control variants
-    ├── references.bib              # Clean 275-entry BibTeX file matching the published manuscript
-    ├── screening_audit_stage1.csv  # Example Stage-1 screening decisions with rule codes and rationales
-    └── prisma_summary.json         # Frozen PRISMA-2020 and distribution counts (cutoff 2026-12-11)
+    ├── stage1_screening_log_2773.csv          # Complete per-paper Stage-1 screening log (2,773 unique records)
+    ├── query_execution_snapshot_2026-12-11.json # Frozen Dec 11, 2026 query log, LNCS resolution, and round ledger
+    ├── corpus_493.json                        # Complete structured coding for all 493 qualified studies (with ref_num)
+    ├── deep_corpus_217.csv                    # CSV index of all 217 deep-analysis studies sorted by survey [N]
+    ├── ec9_corpus_276.csv                     # CSV index of the 276 EC9 geometric/classical-control variants
+    ├── references.bib                         # Clean 276-entry BibTeX file matching the published manuscript
+    └── prisma_summary.json                    # Frozen PRISMA-2020 and distribution counts (cutoff 2026-12-11)
 ```
 
 ## Requirements
@@ -98,7 +100,7 @@ Open `workspace/stage1_candidates.csv` and screen candidates against the inclusi
 - Two authors independently fill the `decision`, `rule_code`, `primary_layer`, `subcategory`, and `notes` columns.
 - Disagreements are reconciled via joint full-text inspection, with unresolved boundary cases adjudicated by a third senior author.
 - Qualified studies are split into Stage-1 deep-analysis papers (`171` in our snapshot) and full-text-verified EC9 homogeneous control variants (`276` in our snapshot, retained in all global statistics).
-- See `data/screening_audit_stage1.csv` for concrete examples of recorded `INCLUDE`, `EC9`, and `EXCLUDE` decisions with per-paper rationales.
+- See `data/stage1_screening_log_2773.csv` for the complete 2,773-record Stage-1 screening ledger (`INCLUDE_DEEP`, `QUALIFIED_EC9`, and `EXCLUDE` decisions with rule codes and per-paper rationales) and `data/query_execution_snapshot_2026-12-11.json` for the frozen December 11, 2026 query execution and LNCS disambiguation snapshot.
 
 ### Step 4: Stage-2 Bidirectional Citation Snowballing (Rounds 1-3)
 
@@ -108,7 +110,7 @@ Export the Stage-1 admitted papers as `workspace/round1_seeds.csv` (with an `ope
 # Dry run to verify seed counts
 python3 scripts/snowball.py --seeds data/deep_corpus_217.csv --dry-run
 
-# Round 1
+# Round 1 (default --max-forward-per-seed 200 reproduces the 2026-12-11 snapshot; pass 0 for full cursor pagination)
 python3 scripts/snowball.py \
   --seeds workspace/round1_seeds.csv \
   --seen workspace/stage1_candidates.csv \

@@ -24,7 +24,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Combines high-level model checking with STL online monitors validating low-level controller assumptions at runtime.",
-    "ref_num": 170,
+    "ref_num": 171,
     "cite_key": "v2_saferob_mcrv",
     "url": "https://doi.org/10.1007/978-3-319-67531-2_11"
   },
@@ -53,7 +53,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Incremental SMT composition resolving conflicts among multiple prioritized CPS runtime enforcers on Parrot minidrones.",
-    "ref_num": 169,
+    "ref_num": 170,
     "cite_key": "v2_symbenforce",
     "url": "https://doi.org/10.1007/978-3-319-67531-2_5"
   },
@@ -82,7 +82,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Stream runtime monitoring deployed on DLR ARTIS unmanned aircraft flight computer for real-time hazard and fault detection.",
-    "ref_num": 172,
+    "ref_num": 173,
     "cite_key": "v2_uas_streamrv",
     "url": "https://doi.org/10.1007/978-3-319-67531-2_3"
   },
@@ -111,7 +111,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Time-varying CBFs encoding Signal Temporal Logic tasks into real-time convex QPs for scalable multi-robot systems.",
-    "ref_num": 166,
+    "ref_num": 167,
     "cite_key": "v2_stlcbf",
     "url": "https://doi.org/10.1109/lcsys.2018.2853182"
   },
@@ -140,7 +140,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Derives state-space Control Invariants via system identification over vehicle physics and PID control laws, then instruments the controller binary directly to accumulate prediction residuals over sliding windows for runtime physical-attack detection.",
-    "ref_num": 140,
+    "ref_num": 141,
     "cite_key": "s0_26",
     "url": "https://openalex.org/W2891240227"
   },
@@ -169,7 +169,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Second-order mechanical-system CBFs enforcing friction-cone contact and actuator bounds on an Allegro robotic hand.",
-    "ref_num": 117,
+    "ref_num": 118,
     "cite_key": "v2_graspcbf",
     "url": "https://doi.org/10.1109/tcst.2019.2952317"
   },
@@ -198,7 +198,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Computes a real-time path velocity scaling factor combining ISO/TS 15066 Speed and Separation Monitoring (SSM) and Power and Force Limiting (PFL) across robot link segments and tracked human body points.",
-    "ref_num": 143,
+    "ref_num": 144,
     "cite_key": "s0_28",
     "url": "https://openalex.org/W3043377354"
   },
@@ -227,7 +227,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Dynamic stream-based RTLola monitor validated on DLR ARTIS unmanned aircraft mission logs and flight-computer testbed.",
-    "ref_num": 91,
+    "ref_num": 92,
     "cite_key": "v2_rtlola_uav",
     "url": "https://doi.org/10.1007/978-3-030-53291-8_3"
   },
@@ -256,7 +256,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Integrates RTAMT quantitative STL runtime monitoring into closed-loop CARLA autonomous driving.",
-    "ref_num": 173,
+    "ref_num": 174,
     "cite_key": "v2_carlarv",
     "url": "https://doi.org/10.1007/978-3-030-60508-7_9"
   },
@@ -285,7 +285,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Trains a self-supervised multi-modal normalizing flow (Real-NVP over fixed autoencoder features of RGB, gravity-aligned depth, and surface normals) solely on previously traversed safe terrain to generate 3D-projected anomaly/traversability maps.",
-    "ref_num": 130,
+    "ref_num": 131,
     "cite_key": "s0_18",
     "url": "https://doi.org/10.1109/lra.2020.2967706"
   },
@@ -314,7 +314,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Uses offline system identification to build nonlinear physical-invariant models paired with an Extended Kalman Filter (EKF) and CUSUM change-point detector running as a parallel reference monitor against stealthy sensor-injection attacks.",
-    "ref_num": 141,
+    "ref_num": 142,
     "cite_key": "s0_27",
     "url": "https://openalex.org/W3048912858"
   },
@@ -343,7 +343,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Compiles high-level stream runtime verification specifications into bounded-time/memory monitors checking plan assumptions during live UAV missions",
-    "ref_num": 120,
+    "ref_num": 121,
     "cite_key": "zudaire2021assumerv",
     "url": "https://doi.org/10.1109/icra48506.2021.9561671"
   },
@@ -372,7 +372,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Energy-tank passivity-based CBF filter avoiding manipulator singularities while preserving interaction passivity on Kinova Gen3.",
-    "ref_num": 147,
+    "ref_num": 148,
     "cite_key": "v2_passivity_cbf",
     "url": "https://doi.org/10.1109/cdc45484.2021.9683597"
   },
@@ -403,7 +403,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Automatically translates a fragment of LTL task specifications into a sequence of constrained reachability QPs combining composed finite-time CBFs (FCBFs) for progress and prioritized zeroing CBFs (ZCBFs) for safety.",
-    "ref_num": 165,
+    "ref_num": 166,
     "cite_key": "s0_09",
     "url": "https://doi.org/10.1109/tro.2020.3031254"
   },
@@ -432,7 +432,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Combines early and late multimodal deep sensor fusion of RGB, depth, and audio streams with central dropout and batch normalization to classify successful vs. failed manipulation executions.",
-    "ref_num": 131,
+    "ref_num": 132,
     "cite_key": "s0_19",
     "url": "https://doi.org/10.1109/iros51168.2021.9636455"
   },
@@ -461,7 +461,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Formalizes the synchronous/asynchronous message-passing execution context of Behavior Trees (RobMoSys/YARP) and synthesizes finite-state runtime monitors from formal temporal property specifications.",
-    "ref_num": 119,
+    "ref_num": 120,
     "cite_key": "s0_08",
     "url": "https://doi.org/10.1109/iros51168.2021.9636129"
   },
@@ -490,7 +490,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Spatiotemporal perception logic (PerceMon) monitoring object detection and tracking consistency online in CARLA.",
-    "ref_num": 138,
+    "ref_num": 139,
     "cite_key": "v2_percemon",
     "url": "https://doi.org/10.1007/978-3-030-88494-9_18"
   },
@@ -521,7 +521,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Evaluates three ML runtime monitors supervising onboard landing-zone perception to trigger controlled emergency landing or default parachute deployment",
-    "ref_num": 137,
+    "ref_num": 138,
     "cite_key": "guerin2022uavmlrm",
     "url": "https://doi.org/10.1109/icra46639.2022.9811924"
   },
@@ -552,7 +552,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Decomposes model-free safe RL into a utility maximizer policy and a learned Safety Editor policy that maps proposed actions to safe actions by maximizing cumulative constraint reward while minimizing a utility Q-value hinge loss.",
-    "ref_num": 162,
+    "ref_num": 163,
     "cite_key": "s0_47",
     "url": "https://openalex.org/W7133184370"
   },
@@ -581,7 +581,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Defines Belief Control Barrier Functions (BCBFs) via Value-at-Risk directly over hybrid continuous-discrete EKF Gaussian belief dynamics to enforce probabilistic safety under stochastic process and measurement noise.",
-    "ref_num": 160,
+    "ref_num": 161,
     "cite_key": "s0_45",
     "url": "https://doi.org/10.1109/lra.2023.3330662"
   },
@@ -610,7 +610,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Uses an implicit NeRF scene representation to render single-step depth foresight for candidate actions and enforces a discrete-time visual CBF via local action resampling when the nominal action is unsafe.",
-    "ref_num": 152,
+    "ref_num": 153,
     "cite_key": "s0_38",
     "url": "https://doi.org/10.1109/icra48891.2023.10161482"
   },
@@ -641,7 +641,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Decomposes motion and model uncertainty across Trajectron++ and PGP prediction stages to detect hazardous motion-prediction failures on nuScenes",
-    "ref_num": 136,
+    "ref_num": 137,
     "cite_key": "shao2023motionfail",
     "url": "https://doi.org/10.1109/icra48891.2023.10160596"
   },
@@ -672,7 +672,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Model-free neural fault detection and isolation switching CBF controllers upon unknown Crazyflie motor faults.",
-    "ref_num": 142,
+    "ref_num": 143,
     "cite_key": "v2_neuralfdi",
     "url": "https://doi.org/10.1109/lcsys.2023.3302768"
   },
@@ -701,7 +701,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Uses a QP with dynamic link-wise Safety Control Barrier Functions (SCBFs) and passive-energy stability constraints to vary null-space stiffness and damping in a redundant manipulator without perturbing the primary Cartesian task.",
-    "ref_num": 146,
+    "ref_num": 147,
     "cite_key": "s0_33",
     "url": "https://doi.org/10.1109/iros55552.2023.10342181"
   },
@@ -730,7 +730,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Task-aware risk estimation quantifying how perception errors propagate into downstream AV collision risk on real driving data.",
-    "ref_num": 93,
+    "ref_num": 94,
     "cite_key": "v2_taskaware_percept",
     "url": "https://doi.org/10.15607/rss.2023.xix.100"
   },
@@ -759,7 +759,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Propagates probabilistic multi-agent trajectory forecast distributions through the AV planning cost (e.g., TTC and distance) and flags task-relevant prediction failures when realized cost exceeds a data-free calibrated p-quantile threshold.",
-    "ref_num": 129,
+    "ref_num": 130,
     "cite_key": "s0_17",
     "url": "https://openalex.org/W4288055043"
   },
@@ -790,7 +790,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Pairs an autoregressive causal Transformer policy with a differentiable Control Barrier Critic trained from safe/unsafe demonstrations and runs online gradient-based action optimization to keep predicted future states in the learned safe set.",
-    "ref_num": 154,
+    "ref_num": 155,
     "cite_key": "s0_39",
     "url": "https://doi.org/10.1109/icra57147.2024.10611109"
   },
@@ -819,7 +819,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Learns a Fault-Tolerant Neural CBF (FT-NCBF) from derived necessary-and-sufficient safety conditions and combines it with a bank of EKFs and conflict-resolution logic to synthesize safe control under sensor faults and spoofing attacks.",
-    "ref_num": 156,
+    "ref_num": 157,
     "cite_key": "s0_41",
     "url": "https://doi.org/10.1109/icra57147.2024.10610491"
   },
@@ -881,7 +881,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Gradient-guided runtime enforcer repairing Apollo AV trajectories online against STL traffic rules.",
-    "ref_num": 167,
+    "ref_num": 168,
     "cite_key": "v2_redriver",
     "url": "https://doi.org/10.1145/3597503.3639151"
   },
@@ -910,7 +910,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Whole-body task-space CBF-QP enforcing contact, balance, and torso limits in MuJoCo and on a physical Digit bipedal humanoid.",
-    "ref_num": 153,
+    "ref_num": 154,
     "cite_key": "v2_humanoid_wbc",
     "url": "https://doi.org/10.23919/acc60939.2024.10644227"
   },
@@ -939,7 +939,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Black-box safety monitoring estimating real-time violation probabilities for deep RL autonomous driving agents.",
-    "ref_num": 92,
+    "ref_num": 93,
     "cite_key": "v2_smarla",
     "url": "https://doi.org/10.1109/tse.2024.3491496"
   },
@@ -968,7 +968,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Combines fast Statistical Temporal Action Consistency (STAC) over consecutive generative action-chunk distributions for erratic failures with slower VLM video-QA monitoring for task-progression failures, calibrated solely on successful rollouts.",
-    "ref_num": 123,
+    "ref_num": 124,
     "cite_key": "s0_11",
     "url": "https://openalex.org/W4403964156"
   },
@@ -997,7 +997,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Monitors monocular camera pose estimates independently of the estimator by rendering novel scene views from a pretrained NeRF and verifying pose error within tolerance ε via stereo PnP (VERF-PnP) or three-view optical-flow ordering (VERF-Light).",
-    "ref_num": 132,
+    "ref_num": 133,
     "cite_key": "s0_20",
     "url": "https://doi.org/10.1109/lra.2023.3341765"
   },
@@ -1026,7 +1026,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Formulates an ellipsoidal CBF with active constraint pruning directly over 3D Gaussian Splatting primitives reconstructed online via ROS2 SplatBridge, minimally filtering teleoperated or nominal drone actions.",
-    "ref_num": 151,
+    "ref_num": 152,
     "cite_key": "s0_37",
     "url": "https://doi.org/10.1109/icra55743.2025.11128723"
   },
@@ -1055,7 +1055,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Automatic ROS adapter deploying stream-based RTLola monitors onboard UAVs to cross-validate ML person detections against LiDAR.",
-    "ref_num": 122,
+    "ref_num": 123,
     "cite_key": "v2_rtlola_ros",
     "url": "https://doi.org/10.1007/978-3-032-05435-7_6"
   },
@@ -1084,7 +1084,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Frames failure detection for diffusion/flow-matching policies as sequential OOD detection from successful demonstrations only, pairing learned scalar epistemic-uncertainty scores (best: conditional normalizing flow logpZO) with time-varying conformal prediction bands.",
-    "ref_num": 124,
+    "ref_num": 125,
     "cite_key": "s0_12",
     "url": "https://doi.org/10.15607/rss.2025.xxi.073"
   },
@@ -1115,7 +1115,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Uses a VLM to generate real-time executable spatio-temporal constraint-checking code evaluated over compact geometric constraint elements extracted by a part/instance-level segmentation model (ConSeg), halting execution and triggering replanning on violation.",
-    "ref_num": 174,
+    "ref_num": 175,
     "cite_key": "s0_02",
     "url": "https://doi.org/10.1109/CVPR52734.2025.00649"
   },
@@ -1146,7 +1146,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Pairs Gaussian Process regression of unmodeled dynamics with a chance-constrained certifying SOCP filter and an online constraint-guided data selection algorithm that cuts inference complexity from quadratic to linear in dataset size.",
-    "ref_num": 157,
+    "ref_num": 158,
     "cite_key": "s0_42",
     "url": "https://doi.org/10.1109/tro.2025.3577022"
   },
@@ -1175,7 +1175,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Solves Poisson's elliptic PDE with Dirichlet boundaries and a smooth guidance vector field over real-time segmented occupancy maps to synthesize a smooth perception-driven safety function for CBF-QP velocity filtering.",
-    "ref_num": 149,
+    "ref_num": 150,
     "cite_key": "s0_35",
     "url": "https://doi.org/10.15607/rss.2025.xxi.137"
   },
@@ -1206,7 +1206,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Introduces Graph Control Barrier Functions (GCBF) parameterized via GNNs over local agent/LiDAR neighborhoods and jointly trains a distributed safe control policy using QP-projected supervision under actuation limits.",
-    "ref_num": 155,
+    "ref_num": 156,
     "cite_key": "s0_40",
     "url": "https://doi.org/10.1109/tro.2025.3530348"
   },
@@ -1264,7 +1264,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Fuses a phase-grounded VLM visual detector (ConditionNET) for environment-driven anomalies with a GMM/GMR force-and-motion detector for robot/contact anomalies using a confidence-based winner-takes-all Mixture-of-Experts rule.",
-    "ref_num": 133,
+    "ref_num": 134,
     "cite_key": "s0_21",
     "url": "https://doi.org/10.1109/iros60139.2025.11245878"
   },
@@ -1293,7 +1293,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Conformalized neural CBF providing finite-sample probabilistic safety guarantees for hard-to-formalize constraints like deadlocks.",
-    "ref_num": 163,
+    "ref_num": 164,
     "cite_key": "v2_conformal_ncbf",
     "url": "https://doi.org/10.1109/cdc57313.2025.11312782"
   },
@@ -1322,7 +1322,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Couples a uniformly ultimately bounded online uncertainty estimator and analytical estimation-error bounds with CBF-QP and HOCBF-SOCP safety filters to handle both matched and unmatched state/input-dependent uncertainties.",
-    "ref_num": 158,
+    "ref_num": 159,
     "cite_key": "s0_43",
     "url": "https://doi.org/10.1109/tac.2025.3538742"
   },
@@ -1353,7 +1353,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Runtime enforcement for hybrid CPS ensuring continuous-signal STL specifications over online executions.",
-    "ref_num": 168,
+    "ref_num": 169,
     "cite_key": "v2_stlre",
     "url": "https://doi.org/10.1145/3716863.3718052"
   },
@@ -1382,7 +1382,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Maps an environmental contact-force bound into a convex underapproximated safe tip-position set via deformable-surface mechanics and enforces it with a PCC-dynamics CBF-QP supervising pneumatic pressures.",
-    "ref_num": 144,
+    "ref_num": 145,
     "cite_key": "s0_30",
     "url": "https://doi.org/10.1109/lra.2025.3609669"
   },
@@ -1469,7 +1469,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Extends scene-graph specifications with symbolic entities tracked across time in an LTLf-based DSL compiled into deterministic finite automata (DFAs) for online runtime monitoring of temporal driving rules.",
-    "ref_num": 118,
+    "ref_num": 119,
     "cite_key": "s0_07",
     "url": "https://doi.org/10.1145/3729382"
   },
@@ -1500,7 +1500,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Combines equivalence voting over sampled NL-to-LTL translations, Büchi-automaton constrained decoding that zeros probabilities of actions leading to non-accepting states, and domain-specific LLM fine-tuning for safe and efficient planning.",
-    "ref_num": 164,
+    "ref_num": 165,
     "cite_key": "s0_03",
     "url": "https://arxiv.org/abs/2409.19471 / ICRA 2025"
   },
@@ -1529,7 +1529,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Trains a neural Traversability-based CBF from manually driven safe/unsafe elevation-map observations and enforces it as an online trajectory-optimization safety constraint to prevent rollover and immobilization on off-road terrain.",
-    "ref_num": 161,
+    "ref_num": 162,
     "cite_key": "s0_46",
     "url": "https://doi.org/10.1109/iros60139.2025.11247669"
   },
@@ -1558,7 +1558,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Provides a lightweight DSL of trigger–predicate–enforcement rules (manually authored or LLM-generated) that deterministically intercept agent actions at discrete execution checkpoints to halt, modify, or invoke self-examination.",
-    "ref_num": 171,
+    "ref_num": 172,
     "cite_key": "s0_06",
     "url": "https://doi.org/10.1145/3744916.3764546"
   },
@@ -1587,7 +1587,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Trains an unsupervised sliding-window VAE on 500 Hz nominal TCP pose, velocity, and force/torque streams with nominal reconstruction thresholds to detect contact-rich anomalies online via ROS and immediately stop robot motion.",
-    "ref_num": 134,
+    "ref_num": 135,
     "cite_key": "s0_22",
     "url": "https://doi.org/10.1109/lra.2026.3664647"
   },
@@ -1616,7 +1616,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Uses a VLM (Gemma 3 27B) with structured spatial-logic predicates (ON, NEAR, AROUND, BETWEEN) and CoT reasoning to infer contextual safety rules online, grounds them via SAM3 and depth into a probabilistic SDF, and enforces them with a CBF-QP carrying supermartingale perception-uncertainty bounds.",
-    "ref_num": 121,
+    "ref_num": 122,
     "cite_key": "s0_54",
     "url": "https://arxiv.org/abs/2602.19983v2"
   },
@@ -1645,7 +1645,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Formalizes soft-actuator material safety as a critical hyperelastic strain-energy threshold W_safe and enforces it on second-order pressurized-tube dynamics via a high-order CBF-QP (HOCBF-QP).",
-    "ref_num": 145,
+    "ref_num": 146,
     "cite_key": "s0_31",
     "url": "https://doi.org/10.1109/lra.2026.3681103"
   },
@@ -1674,7 +1674,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Encodes multi-frame operation snapshots and failure context with CLIP (ViT-B-32) to retrieve similar documented warehouse failures via cosine similarity, then prompts an off-the-shelf VLM (Qwen2.5-VL-32B) with a structured JSON template to classify failure status and sub-causes.",
-    "ref_num": 107,
+    "ref_num": 108,
     "cite_key": "s0_25",
     "url": "https://doi.org/10.1109/iros61738.2026.11776157"
   },
@@ -1705,7 +1705,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Learns nominal short-horizon visual dynamics with an action-conditioned flow-matching world model and scores inverse-transport nonconformity of observed endpoint latents against conformal thresholds calibrated on successful rollouts.",
-    "ref_num": 126,
+    "ref_num": 127,
     "cite_key": "s0_16",
     "url": "https://doi.org/10.1109/lra.2026.3761270"
   },
@@ -1734,7 +1734,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Builds a compact memory of nominal expert demonstrations, aligns incoming observations via optimal transport to produce anomaly heatmaps, applies spatio-temporal conformal prediction thresholds, and invokes a VLM semantic filter to discard benign anomalies.",
-    "ref_num": 127,
+    "ref_num": 128,
     "cite_key": "s0_24",
     "url": "https://doi.org/10.1109/icra57385.2026.11696900"
   },
@@ -1763,7 +1763,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "RL-trained 7B video-MLLM active critic (PRIMO R1) eliciting CoT progress and failure detection across sim and real humanoids.",
-    "ref_num": 110,
+    "ref_num": 111,
     "cite_key": "v2_primo_r1",
     "url": "https://doi.org/10.1007/978-3-032-37383-0_33"
   },
@@ -1792,7 +1792,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Samples the manipulator surface at resolution epsilon, buffers the 3D occupancy grid by Pontryagin difference, solves a single 3D Poisson Safety Function, and enforces ISSf-CBF constraints at all sample points in a real-time multi-constraint QP.",
-    "ref_num": 150,
+    "ref_num": 151,
     "cite_key": "s0_36",
     "url": "https://doi.org/10.1109/iros61738.2026.11776760"
   },
@@ -1821,7 +1821,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Grammar-constrained LLM refinement updating operational CPS safety rules to remain consistent with observed behavior.",
-    "ref_num": 176,
+    "ref_num": 177,
     "cite_key": "v2_grammarsafe",
     "url": "https://doi.org/10.1145/3788550.3794884"
   },
@@ -1852,7 +1852,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Uses inter- and intra-trajectory contrastive learning to discover localized failure-indicative actions and calibrates online alarms via conformal prediction across OpenVLA, pi_0, and pi_0.5",
-    "ref_num": 128,
+    "ref_num": 129,
     "cite_key": "park2026hideandseek",
     "url": "https://doi.org/10.48550/arxiv.2605.30834"
   },
@@ -1881,7 +1881,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Post-trains a base VLM (PaliGemma2-mix-3B) with LoRA on constructed semantic-misalignment datasets and ensembles lightweight classification heads (FS blocks) attached across multiple internal VLM layers.",
-    "ref_num": 106,
+    "ref_num": 107,
     "cite_key": "s0_15",
     "url": "https://doi.org/10.1109/icra57385.2026.11695934"
   },
@@ -1910,7 +1910,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Reachability-based certified pose estimation bounding perception localization error on sim and real-world sign images.",
-    "ref_num": 139,
+    "ref_num": 140,
     "cite_key": "v2_certpose",
     "url": "https://doi.org/10.1007/978-3-032-32537-2_23"
   },
@@ -1939,7 +1939,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Replaces a single smooth CBF whose Lie derivative vanishes on compact safe sets (causing filter inactivity and chattering) with an intersection of multiple CBFs having disjoint relative-degree singularities plus sampled-data tightening.",
-    "ref_num": 159,
+    "ref_num": 160,
     "cite_key": "s0_44",
     "url": "https://doi.org/10.1109/tac.2025.3608258"
   },
@@ -1970,7 +1970,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Uses an unsupervised Robot-Conditioned Normalizing Flow over decoupled robot-state queries and sparse object point-set trajectories trained solely on nominal demonstrations to score OOD anomalies and trigger homing rollback (state-level OOD) or task replanning (task-level OOD).",
-    "ref_num": 125,
+    "ref_num": 126,
     "cite_key": "s0_14",
     "url": "https://openalex.org/W7135210848"
   },
@@ -2001,7 +2001,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Retrieves pre-constructed failure memory for fast online similarity detection and supplies grounded failure reports to a VLM reasoner",
-    "ref_num": 109,
+    "ref_num": 110,
     "cite_key": "ying2026robofailring",
     "url": "https://doi.org/10.18653/v1/2026.acl-long.602"
   },
@@ -2061,7 +2061,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Training-free VLM and epistemic-map Semantic Navigation Rectification Module enforcing 177 regulatory rules in Rule-VLN.",
-    "ref_num": 177,
+    "ref_num": 178,
     "cite_key": "v2_rulevln",
     "url": "https://doi.org/10.1007/978-3-032-37252-9_26"
   },
@@ -2150,7 +2150,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Multi-task self-refining VLM trained on heterogeneous sparse binary and rich reasoning labels with inference-time self-certainty selection",
-    "ref_num": 108,
+    "ref_num": 109,
     "cite_key": "qi2026armor",
     "url": "https://doi.org/10.48550/arxiv.2602.12405"
   },
@@ -2182,7 +2182,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Generates perturbed safe/unsafe rollouts in a Gaussian Splatting digital twin to learn a spectral-normalized Lipschitz minimum-reward Q(s,a) over visibility, recognizability, and graspability, then applies Nagumo-inspired gradient ascent on Q(s,a) to steer actions back into the safe set when Q<0.",
-    "ref_num": 97,
+    "ref_num": 98,
     "cite_key": "s0_13",
     "url": "https://openalex.org/W7160296391"
   },
@@ -2211,7 +2211,7 @@
     "eval_type": "Theory",
     "has_hardware": false,
     "key_mechanism": "Formally proves via KKT optimality conditions that linear-complementarity QP (LCQP) obstacle-avoidance constraints and sampled-data first-order CBF-QPs yield identical minimum-deviation whole-body velocity projections for single and multiple constraints.",
-    "ref_num": 148,
+    "ref_num": 149,
     "cite_key": "s0_34",
     "url": "https://doi.org/10.1109/tac.2026.3716907"
   },
@@ -2242,7 +2242,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Represents LLM-generated robot skills as dual-interface semantic contracts (proposition-aligned API wrappers + plan templates), checks skill-level LTL feasibility and plan-level NuSMV satisfaction, and translates verifier counterexamples into textual gradients that evolve reusable skills with frozen model weights.",
-    "ref_num": 175,
+    "ref_num": 176,
     "cite_key": "s0_55",
     "url": "https://arxiv.org/abs/2606.05395v1"
   },
@@ -2271,7 +2271,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Adds a training-free plug-and-play CBF-QP safety constraint layer after pretrained VLA action heads by using a VLM (GLM-4.5V) and GroundingDINO plus fused depth point clouds to fit MVEE ellipsoids around the critical obstacle and end-effector.",
-    "ref_num": 104,
+    "ref_num": 105,
     "cite_key": "s0_48",
     "url": "https://openalex.org/W4417446096"
   },
@@ -2302,7 +2302,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Runs dual class-specific world models (success and failure) atop a compressed Cosmos video backbone with conformal prediction thresholds to classify live inspection streams as success, known failure (mark for revisit), or OOD anomaly (trigger PTZ zoom).",
-    "ref_num": 135,
+    "ref_num": 136,
     "cite_key": "s0_23",
     "url": "https://doi.org/10.1109/icra57385.2026.11695901"
   },
@@ -2331,7 +2331,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Reuses internal VLA attention heads at every control step to localize the active manipulation target, treats remaining tracked objects as obstacles, and enforces a CBF filter",
-    "ref_num": 105,
+    "ref_num": 106,
     "cite_key": "park2026knows",
     "url": "https://doi.org/10.48550/arxiv.2606.09749"
   },
@@ -2360,7 +2360,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Formulates discrete-time exponential and reciprocal Control Barrier Functions (DCBFs) as nonlinear/QCQP step-to-step constraints over linearized Poincaré foot-placement maps to steer 3D bipedal walking around moving obstacles.",
-    "ref_num": 213,
+    "ref_num": 214,
     "cite_key": "s1_46",
     "url": "https://doi.org/10.15607/rss.2017.xiii.073"
   },
@@ -2389,7 +2389,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Formally verified decentralized motion planner and event-driven ROS runtime framework for distributed mobile robot teams.",
-    "ref_num": 88,
+    "ref_num": 89,
     "cite_key": "v2_drona",
     "url": "https://doi.org/10.1145/3055004.3055022"
   },
@@ -2420,7 +2420,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Foundational reactive synthesis shield enforcing temporal-logic safety invariants during RL exploration and execution.",
-    "ref_num": 87,
+    "ref_num": 88,
     "cite_key": "v2_shieldrl",
     "url": "https://doi.org/10.1609/aaai.v32i1.11797"
   },
@@ -2449,7 +2449,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Reusable KeYmaera X differential dynamic logic safety net guaranteeing safety and liveness for Dubins ground-robot waypoint following.",
-    "ref_num": 90,
+    "ref_num": 91,
     "cite_key": "v2_formal_safetynet",
     "url": "https://doi.org/10.1109/lra.2019.2923099"
   },
@@ -2478,7 +2478,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Unifies worst-case Hamilton-Jacobi reachability with online Gaussian Process disturbance learning and real-time Bayesian model validation to yield a least-restrictive safety filter that switches whenever V(x)<=0 or model confidence decays.",
-    "ref_num": 219,
+    "ref_num": 220,
     "cite_key": "s1_20",
     "url": "https://doi.org/10.1109/tac.2018.2876389"
   },
@@ -2507,7 +2507,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Real-time predictive runtime monitor computing probabilistic geofence control envelopes for stochastic UAVs using flight data.",
-    "ref_num": 232,
+    "ref_num": 233,
     "cite_key": "v2_predrv",
     "url": "https://doi.org/10.1007/978-3-030-32079-9_20"
   },
@@ -2567,7 +2567,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Precomputes offline Forward Reachable Sets (FRS) that provably bound tracking error and embed braking-to-stop maneuvers, mapping sensed obstacles online to safe trajectory parameter constraints for persistently feasible receding-horizon planning.",
-    "ref_num": 178,
+    "ref_num": 179,
     "cite_key": "s1_27",
     "url": "https://doi.org/10.1177/0278364920943266"
   },
@@ -2596,7 +2596,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Embeds Hamilton-Jacobi-Isaacs (HJI) backward reachability escape-maneuver constraints over a 3-step (30 ms) lookahead inside a 100 Hz MPC tracking QP to minimally intervene during interactive highway weaving.",
-    "ref_num": 206,
+    "ref_num": 207,
     "cite_key": "s1_28",
     "url": "https://doi.org/10.1177/0278364920950795"
   },
@@ -2625,7 +2625,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Computes offline parameterized joint reachable sets containing a braking fail-safe maneuver, composes full-arm workspace swept volumes online via polynomial zonotopes, and optimizes safe parameters or executes the retained braking plan.",
-    "ref_num": 221,
+    "ref_num": 222,
     "cite_key": "s1_22",
     "url": "https://doi.org/10.15607/rss.2020.xvi.100"
   },
@@ -2656,7 +2656,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "ROS runtime assurance integration of SOTER coordinating untrusted controllers with verified safe fallbacks on TurtleBot3.",
-    "ref_num": 89,
+    "ref_num": 90,
     "cite_key": "v2_soter_ros",
     "url": "https://doi.org/10.1007/978-3-030-60508-7_10"
   },
@@ -2685,7 +2685,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Uses a data-driven nonlinear MPC formulation with state/input-dependent uncertainty bounds and a terminal safe set to certify or minimally modify arbitrary black-box RL control inputs so a safe backup trajectory always exists.",
-    "ref_num": 179,
+    "ref_num": 180,
     "cite_key": "s1_31",
     "url": "https://doi.org/10.1016/j.automatica.2021.109597"
   },
@@ -2714,7 +2714,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Uses self-supervised sinusoidal neural networks (SIREN) as a mesh-free PDE solver to approximate high-dimensional Hamilton-Jacobi backward reachable tubes and safety controllers without explicit supervision.",
-    "ref_num": 220,
+    "ref_num": 221,
     "cite_key": "s1_21",
     "url": "https://openalex.org/W3095813648"
   },
@@ -2743,7 +2743,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Verifies arbitrary planned AV trajectories online by solving convex optimization problems to attach a provably collision-free fail-safe trajectory (braking or evasive) against set-based occupancy predictions of all traffic participants.",
-    "ref_num": 224,
+    "ref_num": 225,
     "cite_key": "s1_29",
     "url": "https://openalex.org/W3114470638"
   },
@@ -2772,7 +2772,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "KeYmaera X differential dynamic logic safety net validating neural waypoint-navigation outputs and substituting verified fallbacks.",
-    "ref_num": 231,
+    "ref_num": 232,
     "cite_key": "v2_verified_safetynet",
     "url": "https://doi.org/10.1007/978-3-030-90870-6_7"
   },
@@ -2803,7 +2803,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Unifies backup-set Control Barrier Functions with Lipschitz state-estimation error bounds into a Measurement-Robust Backup Set Optimization Program (MR-BS-OP) that guarantees safety under imperfect sensor measurements.",
-    "ref_num": 214,
+    "ref_num": 215,
     "cite_key": "s1_47",
     "url": "https://doi.org/10.1109/iros51168.2021.9636584"
   },
@@ -2832,7 +2832,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Performs Bayesian intent inference over a finite hypothesis space of safety-guarantee LTL formulas using product-automaton shortest paths and a Boltzmann rationality model to forecast future position distributions via Monte Carlo.",
-    "ref_num": 190,
+    "ref_num": 191,
     "cite_key": "s1_17",
     "url": "https://doi.org/10.1109/icra48506.2021.9561193"
   },
@@ -2861,7 +2861,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Trains neural failure predictors over visual observation histories by directly minimizing class-conditional PAC-Bayes generalization bounds on false-positive and false-negative rates, triggering an emergency stop/land policy.",
-    "ref_num": 181,
+    "ref_num": 182,
     "cite_key": "s1_10",
     "url": "https://doi.org/10.15607/rss.2022.xviii.042"
   },
@@ -2890,7 +2890,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Parametric model checking (PRESTO) forecasting system-level requirement disruptions before violations occur.",
-    "ref_num": 233,
+    "ref_num": 234,
     "cite_key": "v2_presto",
     "url": "https://doi.org/10.1145/3524844.3528059"
   },
@@ -2919,7 +2919,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Certifies arbitrary RL inputs via recursively feasible stochastic MPC tubes (calibrated with Bayesian linear inference) connecting the current state to a probabilistic invariant terminal set under unbounded Gaussian disturbances.",
-    "ref_num": 199,
+    "ref_num": 200,
     "cite_key": "s1_32",
     "url": "https://doi.org/10.1109/tac.2021.3049335"
   },
@@ -2950,7 +2950,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Uses a formally verified mode-management unit with velocity-reachable-set monitoring to switch driving authority from a DRL advanced controller to a provably safe Velocity-Obstacle (ORCA) baseline controller before entering unrecoverable states.",
-    "ref_num": 228,
+    "ref_num": 229,
     "cite_key": "s1_49",
     "url": "https://doi.org/10.1109/icra46639.2022.9812177"
   },
@@ -2979,7 +2979,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Formulates scenario-tree stochastic MPC (ST-SMPC) with Bayesian human intent inference that explicitly anticipates the cost of future HJ-reachability shielding overrides during nominal trajectory planning.",
-    "ref_num": 208,
+    "ref_num": 209,
     "cite_key": "s1_38",
     "url": "https://doi.org/10.1109/lra.2022.3155229"
   },
@@ -3010,7 +3010,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Jointly trains a state-value approximator with a behavioral cloning policy across incremental rollout datasets and stops to request remote human help when predicted value stays below threshold for nu consecutive frames.",
-    "ref_num": 194,
+    "ref_num": 195,
     "cite_key": "s1_19",
     "url": "https://doi.org/10.1109/icra48891.2023.10161004"
   },
@@ -3039,7 +3039,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Constructs distribution-free conformal prediction regions directly over STL robustness semantics or indirectly over multi-step RNN/LSTM state predictions to alert impending specification violations with 1-delta confidence.",
-    "ref_num": 182,
+    "ref_num": 183,
     "cite_key": "s1_11",
     "url": "https://openalex.org/W4368362708"
   },
@@ -3068,7 +3068,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Augments diffusion dynamics trajectory training with a pinball quantile loss and applies split conformal prediction to produce guaranteed finite-sample trajectory coverage intervals.",
-    "ref_num": 189,
+    "ref_num": 190,
     "cite_key": "s1_14",
     "url": "https://doi.org/10.52202/075280-3521"
   },
@@ -3097,7 +3097,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Trains a modular uncertainty-informed predictive safety filter for pretrained RL policies to imitate nominal trajectories while avoiding 99%-confidence conformal prediction regions of moving agents.",
-    "ref_num": 197,
+    "ref_num": 198,
     "cite_key": "s1_15",
     "url": "https://doi.org/10.1109/lra.2023.3322644"
   },
@@ -3128,7 +3128,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Formulates a zero-sum reachability safety game jointly over physical dynamics and the robot's online belief/predictor update dynamics (solved via adversarial RL up to 200D) to exploit runtime intent learning without excessive conservatism.",
-    "ref_num": 207,
+    "ref_num": 208,
     "cite_key": "s1_30",
     "url": "https://openalex.org/W4386556465"
   },
@@ -3159,7 +3159,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Maintains an online Petri-net abstraction of active robotic skillsets and runs lookahead model checking to warn before skill transitions violate safety specifications",
-    "ref_num": 192,
+    "ref_num": 193,
     "cite_key": "pelletier2023petrirv",
     "url": "https://doi.org/10.1109/icra48891.2023.10160434"
   },
@@ -3217,7 +3217,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Computes distribution-free conformal prediction balls around LSTM forecasts of dynamic agents and enforces them as collision-avoidance constraints inside a receding-horizon MPC.",
-    "ref_num": 183,
+    "ref_num": 184,
     "cite_key": "s1_13",
     "url": "https://openalex.org/W4383112515"
   },
@@ -3246,7 +3246,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Pairs an ego-vision task policy with an HJ-reachability Safety Bellman Equation backup policy for online shielding during Sim-to-Lab transfer, and uses PAC-Bayes policy-distribution regularization for Lab-to-Real generalization bounds.",
-    "ref_num": 225,
+    "ref_num": 226,
     "cite_key": "s1_37",
     "url": "https://doi.org/10.1016/j.artint.2022.103811"
   },
@@ -3277,7 +3277,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Uses an LSTM driver-intention classifier to dynamically select among multiple Backup Control Barrier Function (BCBF) controllers under actuation limits with verified safe transition conditions.",
-    "ref_num": 229,
+    "ref_num": 230,
     "cite_key": "s1_50",
     "url": "https://doi.org/10.1109/icra57147.2024.10611634"
   },
@@ -3306,7 +3306,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Computes Wasserstein distributionally robust CVaR (DR-CVaR) safe halfspaces from sampled obstacle trajectory predictions and enforces them as linear constraints inside an MPC-like trajectory safety filter.",
-    "ref_num": 202,
+    "ref_num": 203,
     "cite_key": "s1_35",
     "url": "https://doi.org/10.1109/icra57147.2024.10611276"
   },
@@ -3337,7 +3337,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Learns a latent-space cVAE dynamics model and failure classifier within interactive imitation learning, simulating 200 10-step imagined futures to flag nearest-neighbor OOD or high-risk states and escalate to a human.",
-    "ref_num": 193,
+    "ref_num": 194,
     "cite_key": "s1_18",
     "url": "https://doi.org/10.1109/icra57147.2024.10611038"
   },
@@ -3368,7 +3368,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Fuses RGB observations, masked images, and planned trajectories trained on 4,000 real-world fault-injection manipulation rollouts to predict downstream failure likelihood",
-    "ref_num": 191,
+    "ref_num": 192,
     "cite_key": "ma2024camfault",
     "url": "https://doi.org/10.1109/iros58592.2024.10802274"
   },
@@ -3397,7 +3397,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Characterizes the maximal HJ reachability safe/live control set and constructs smooth projection/blending/CBF-QP filters that minimally modify nominal controllers without abrupt bang-bang switching.",
-    "ref_num": 205,
+    "ref_num": 206,
     "cite_key": "s1_25",
     "url": "https://doi.org/10.1109/tro.2024.3454470"
   },
@@ -3428,7 +3428,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Applies distributed conformal prediction to quantify LLM planning uncertainty across robot teams, escalating to human assistance when prediction sets exceed confidence bounds",
-    "ref_num": 184,
+    "ref_num": 185,
     "cite_key": "wang2024satlas",
     "url": "https://doi.org/10.1109/lra.2024.3504233"
   },
@@ -3457,7 +3457,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Extends direct and indirect conformal STL predictive runtime verification to f-divergence-bounded distribution shifts via robust conformal quantiles.",
-    "ref_num": 188,
+    "ref_num": 189,
     "cite_key": "s1_12",
     "url": "https://doi.org/10.1109/ICCPS61052.2024.00022"
   },
@@ -3486,7 +3486,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Overapproximates articulated manipulator swept volumes as parameterized Spherical Forward Occupancy sets paired with an exact polytope signed-distance function for receding-horizon safe trajectory optimization with braking fallbacks.",
-    "ref_num": 222,
+    "ref_num": 223,
     "cite_key": "s1_23",
     "url": "https://doi.org/10.15607/rss.2024.xx.035"
   },
@@ -3515,7 +3515,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Computes centralized and factored belief-support winning regions for almost-sure reach-avoid specifications and integrates prior or on-the-fly backtracking shields into POMCP online planning.",
-    "ref_num": 227,
+    "ref_num": 228,
     "cite_key": "s1_42",
     "url": "https://doi.org/10.1109/icra57147.2024.10610195"
   },
@@ -3575,7 +3575,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Adaptive conformal prediction tightening safety-critical control margins online under non-stationary multi-robot uncertainty.",
-    "ref_num": 203,
+    "ref_num": 204,
     "cite_key": "v2_acp_safectrl",
     "url": "https://doi.org/10.23919/acc60939.2024.10644391"
   },
@@ -3604,7 +3604,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Conjoins sliding-window RND observation-embedding OOD scores with a novel action-chunk entropy (ACE) score, both calibrated via functional conformal prediction solely on successful rollouts.",
-    "ref_num": 187,
+    "ref_num": 188,
     "cite_key": "s1_09",
     "url": "https://doi.org/10.52202/085713-0260"
   },
@@ -3633,7 +3633,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Runs faster-than-real-time zero-sum adversarial gameplay rollouts between a co-trained full-order safety policy and a virtual disturbance adversary to veto candidate quadruped actions that lose the rollout game.",
-    "ref_num": 217,
+    "ref_num": 218,
     "cite_key": "s1_07",
     "url": "https://openalex.org/W4396653718"
   },
@@ -3691,7 +3691,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Learns off-policy safety Q-value functions and a fallback policy via Q-learning/SAC using a theoretically analyzed reward threshold to screen unsafe actions from arbitrary nominal policies without a dynamics model.",
-    "ref_num": 226,
+    "ref_num": 227,
     "cite_key": "s1_43",
     "url": "https://doi.org/10.1109/icra55743.2025.11128125"
   },
@@ -3722,7 +3722,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "ProbStar reachability performing real-time quantitative perception-aware runtime verification on a physical F1Tenth racecar.",
-    "ref_num": 94,
+    "ref_num": 95,
     "cite_key": "v2_perceptqrv",
     "url": "https://doi.org/10.1145/3716550.3722031"
   },
@@ -3751,7 +3751,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Supervises offline imitation learning action chunks (Diffusion Policy, ACT) by verifying continuous-time forward reachable occupancy of both the head plan and an attachable braking backup plan before execution.",
-    "ref_num": 223,
+    "ref_num": 224,
     "cite_key": "s1_26",
     "url": "https://doi.org/10.1109/icra55743.2025.11128656"
   },
@@ -3780,7 +3780,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Learns a discrete-time neural CBF (DPNCBF) to enforce beyond-horizon safety inside Variational Inference MPC (MPPI) and introduces Resampling-Based Rollouts (RBR) to rewire constraint-violating particles onto safe ones.",
-    "ref_num": 201,
+    "ref_num": 202,
     "cite_key": "s1_34",
     "url": "https://doi.org/10.15607/RSS.2025.XXI.112"
   },
@@ -3809,7 +3809,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Combines Control Barrier Functions with non-exchangeable online conformal risk control (geometrically weighted calibration) to dynamically adapt CBF safety margins to multimodal human-motion prediction errors.",
-    "ref_num": 198,
+    "ref_num": 199,
     "cite_key": "s1_16",
     "url": "https://doi.org/10.1109/iros60139.2025.11247339"
   },
@@ -3838,7 +3838,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Learns a model-free neural state-action safety value function from black-box rollouts and enforces a smooth discrete-time Q-CBF constraint to minimally modify human racing inputs instead of abrupt last-resort switching.",
-    "ref_num": 211,
+    "ref_num": 212,
     "cite_key": "s1_44",
     "url": "https://doi.org/10.15607/RSS.2025.XXI.093"
   },
@@ -3869,7 +3869,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Digital-twin formal verification combining hybrid physical dynamics and computational latency on F1Tenth.",
-    "ref_num": 186,
+    "ref_num": 187,
     "cite_key": "v2_soteria",
     "url": "https://doi.org/10.1145/3716863.3718028"
   },
@@ -3898,7 +3898,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Augments latent HJ reachability with world-model epistemic uncertainty (Jensen-Rényi divergence) calibrated via class-conditioned conformal prediction to steer away from both known and OOD hazards.",
-    "ref_num": 180,
+    "ref_num": 181,
     "cite_key": "s1_02",
     "url": "https://openalex.org/W4414768962"
   },
@@ -3958,7 +3958,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Conditions a latent-space HJ safety filter on encodings of user-provided constraint images via a conformally calibrated latent similarity metric trained purely inside DINO-WM imagination.",
-    "ref_num": 215,
+    "ref_num": 216,
     "cite_key": "s1_03",
     "url": "https://doi.org/10.1109/icra57385.2026.11696562"
   },
@@ -3987,7 +3987,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Systematically benchmarks pre-trained vision representations (DINO, R3M, VC1, ResNet) vs. scratch encoders as backbones for failure classifiers, latent world models, and critic-only vs. lookahead HJ safety filters.",
-    "ref_num": 216,
+    "ref_num": 217,
     "cite_key": "s1_04",
     "url": "https://doi.org/10.1109/icra57385.2026.11695923"
   },
@@ -4049,7 +4049,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Couples an end-to-end depth-based RL flight policy (trained with physics-informed Dijkstra guidance rewards) with a real-time high-order CBF (HOCBF) safety filter projecting acceleration commands onto collision-free sets.",
-    "ref_num": 212,
+    "ref_num": 213,
     "cite_key": "s1_45",
     "url": "https://doi.org/10.1109/lra.2026.3703580"
   },
@@ -4080,7 +4080,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Applies sample-efficient nearest-neighbor conformal prediction (without data splitting) to sparse binary human flags on policy rollouts to bound missed-hazard rates and switch an MPC onto safe historical backup trajectories.",
-    "ref_num": 218,
+    "ref_num": 219,
     "cite_key": "s1_54",
     "url": "https://arxiv.org/abs/2501.04823v2"
   },
@@ -4109,7 +4109,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Augments DeepReach with residual boundary parameterization and inter-arm structural symmetry to learn worst-case neural HJ reachability values, embedded in decentralized receding-horizon trajectory optimization with a conservative fail-safe.",
-    "ref_num": 204,
+    "ref_num": 205,
     "cite_key": "s1_24",
     "url": "https://doi.org/10.1109/iros61738.2026.11776987"
   },
@@ -4138,7 +4138,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Data-driven reachability producing real-time PAC-bounded STL safety certificates under unbounded stochastic uncertainty.",
-    "ref_num": 185,
+    "ref_num": 186,
     "cite_key": "v2_pacstl",
     "url": "https://doi.org/10.1109/lcsys.2026.3715556"
   },
@@ -4196,7 +4196,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Parallelizes SQP-ADMM with associative scans and factorization caching on the GPU to jointly optimize nominal trajectories, disturbance-feedback tracking controllers, and closed-loop reachable tubes via System Level Synthesis (SLS).",
-    "ref_num": 200,
+    "ref_num": 201,
     "cite_key": "s1_33",
     "url": "https://doi.org/10.15607/rss.2026.xxii.103"
   },
@@ -4225,7 +4225,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Enforces kinodynamic feasibility and backup-policy safety shielding on all perturbed trajectory samples and weighted averages at every reverse denoising step of training-free Model-Based Diffusion.",
-    "ref_num": 209,
+    "ref_num": 210,
     "cite_key": "s1_40",
     "url": "https://doi.org/10.1109/icra57385.2026.11697214"
   },
@@ -4256,7 +4256,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Constructs distribution-free conformal prediction sets over on-the-fly semantic map cells and switches from exploitation to active exploration whenever uncertainty prevents safe class-dependent reach-avoid planning.",
-    "ref_num": 195,
+    "ref_num": 196,
     "cite_key": "s1_55",
     "url": "https://arxiv.org/abs/2509.25124v2"
   },
@@ -4285,7 +4285,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Couples flow-matching path generation with a two-phase prediction-correction integrator using a vanishing time-scaled vector field and closed-form finite-time-convergent CBF-QP perturbations applied only to the executed path.",
-    "ref_num": 210,
+    "ref_num": 211,
     "cite_key": "s1_41",
     "url": "https://openalex.org/W4414968491"
   },
@@ -4314,7 +4314,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Uses a safety-aware world model to trigger shared-autonomy intervention via joint prospective risk/task gates and plans minimal-deviation CEM residual action corrections in receding horizon.",
-    "ref_num": 196,
+    "ref_num": 197,
     "cite_key": "s1_06",
     "url": "https://openalex.org/W7213437518"
   },
@@ -4343,7 +4343,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Formal probabilistic shielding framework enforcing bounded violation probabilities in stochastic MDPs.",
-    "ref_num": 230,
+    "ref_num": 231,
     "cite_key": "v2_probshield",
     "url": "https://doi.org/10.1007/978-3-032-32526-6_27"
   },
@@ -4374,7 +4374,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Motivated by human visual slip-detection studies, combines gripper motion and base force sensing to trigger rapid closed-loop regrasping when a handed-over object starts falling",
-    "ref_num": 116,
+    "ref_num": 117,
     "cite_key": "parastegari2018handover",
     "url": "https://doi.org/10.1109/tro.2018.2819198"
   },
@@ -4403,7 +4403,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Monitors epistemic uncertainty of a Bayesian visuomotor policy (via Monte Carlo concrete dropout) and uses a distilled uncertainty-foresight model to backtrack and steer toward minimum-uncertainty states upon threshold crossing.",
-    "ref_num": 250,
+    "ref_num": 251,
     "cite_key": "s2_17",
     "url": "https://doi.org/10.1109/icra48506.2021.9561749"
   },
@@ -4434,7 +4434,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Nonlinear MHE and NMPC jointly estimating and accommodating simultaneous multiplicative faults across all four quadcopter rotors.",
-    "ref_num": 85,
+    "ref_num": 86,
     "cite_key": "v2_quad4fault",
     "url": "https://doi.org/10.1109/lcsys.2021.3137099"
   },
@@ -4496,7 +4496,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Formulates occluded autonomous driving as a hybrid zero-sum dynamic game between ego (evader) and a hidden road user (pursuer), ensuring forward hidden sets and danger zones stay disjoint while accounting for future sensor discovery.",
-    "ref_num": 236,
+    "ref_num": 237,
     "cite_key": "s2_01",
     "url": "https://doi.org/10.15607/rss.2021.xvii.066"
   },
@@ -4525,7 +4525,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Continuously monitors modeled human motivation, knowledge, and capacity states as dynamic PDDL action costs in ROSPlan, proactively canceling and replanning collaborative tasks before human-induced action failures occur.",
-    "ref_num": 258,
+    "ref_num": 259,
     "cite_key": "s2_24",
     "url": "https://doi.org/10.1109/icra46639.2022.9812236"
   },
@@ -4585,7 +4585,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Robot-gated interactive imitation learning that allocates a user-specified human intervention budget using ensemble action variance (novelty) combined with a learned task-failure probability critic (risk).",
-    "ref_num": 265,
+    "ref_num": 266,
     "cite_key": "s2_27",
     "url": "https://openalex.org/W3200105264"
   },
@@ -4614,7 +4614,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Pairs a turbine-RPM failure detector with a fault-aware momentum-based QP flight controller and offline singularity-/exhaust-collision-free reference generator to reconfigure iRonCub after single-turbine loss.",
-    "ref_num": 84,
+    "ref_num": 85,
     "cite_key": "s2_10",
     "url": "https://doi.org/10.1109/icra48891.2023.10160615"
   },
@@ -4645,7 +4645,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Formalizes Interactive Fleet Learning (IFL) with Return on Human Effort (ROHE) and schedules scarce remote operators across fleets via Constraint-Uncertainty-Reset (C.U.R.) priority gating.",
-    "ref_num": 266,
+    "ref_num": 267,
     "cite_key": "s2_28",
     "url": "https://openalex.org/W4283742149"
   },
@@ -4674,7 +4674,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Uses a PDDLStream TAMP controller to automate free-space segments while gating control handover to human teleoperators (and later learned policies) strictly during contact-rich, low-tolerance task segments with postcondition return.",
-    "ref_num": 268,
+    "ref_num": 269,
     "cite_key": "s2_30",
     "url": "https://openalex.org/W4387947630"
   },
@@ -4705,7 +4705,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Ontology-driven metacontrol architecture (MROS) reconfiguring ROS robot modes upon component faults.",
-    "ref_num": 244,
+    "ref_num": 245,
     "cite_key": "v2_mros",
     "url": "https://doi.org/10.1109/icse-companion58688.2023.00044"
   },
@@ -4763,7 +4763,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Enables human operators to monitor and override deployed manipulation policies on the job, then continually improves the policy via intervention-weighted behavioral cloning and least-frequently-intervened memory pruning.",
-    "ref_num": 267,
+    "ref_num": 268,
     "cite_key": "s2_29",
     "url": "https://openalex.org/W4385431139"
   },
@@ -4856,7 +4856,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Requirement-driven MILP adaptation integrating graceful degradation and recovery for uncertain CPS missions.",
-    "ref_num": 245,
+    "ref_num": 246,
     "cite_key": "v2_gracefuldegrad",
     "url": "https://doi.org/10.1145/3643915.3644090"
   },
@@ -4887,7 +4887,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Retrieves post-hoc introspective safety/compliance rationalizations from a human-curated knowledge base to align LLM uncertainty with genuine task ambiguity before conformal-prediction clarification gating.",
-    "ref_num": 264,
+    "ref_num": 265,
     "cite_key": "s2_26",
     "url": "https://doi.org/10.52202/079017-2299"
   },
@@ -4918,7 +4918,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Occlusion-aware NMPC accounting for worst-case unseen dynamic agents behind blind spots in sim and real robot hardware.",
-    "ref_num": 238,
+    "ref_num": 239,
     "cite_key": "v2_oampc",
     "url": "https://doi.org/10.1109/tcst.2024.3520462"
   },
@@ -4981,7 +4981,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Integrates an OWL/SPARQL domain ontology (OntoThor) for online rule-based subgoal and safety-failure verification with ontology-guided recovery strategies supplied to a GPT-4 replanner.",
-    "ref_num": 235,
+    "ref_num": 236,
     "cite_key": "s2_20",
     "url": "https://doi.org/10.1109/iros58592.2024.10801853"
   },
@@ -5012,7 +5012,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Model-based safe RL that plans optimistically over epistemic dynamics uncertainty for intrinsic exploration while enforcing pessimism on constraint costs within a calibrated safe policy set.",
-    "ref_num": 239,
+    "ref_num": 240,
     "cite_key": "s2_04",
     "url": "https://openalex.org/W4403565958"
   },
@@ -5043,7 +5043,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Procedurally synthesizes large-scale keyframe-perturbed failure trajectories (FailGen) to instruction-tune an open-source VLM for free-form failure detection and root-cause reasoning that plugs into RL, TAMP, and task-verification loops.",
-    "ref_num": 257,
+    "ref_num": 258,
     "cite_key": "s2_21",
     "url": "https://openalex.org/W4403819024"
   },
@@ -5074,7 +5074,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Deflates Safe Flight Corridors (SFCs) and Euclidean Signed Distance Fields (ESDFs) at each step according to incremental VIO/SLAM odometry error covariance so free space stays locally certified despite unbounded global drift.",
-    "ref_num": 241,
+    "ref_num": 242,
     "cite_key": "s2_06",
     "url": "https://openalex.org/W4414050724"
   },
@@ -5105,7 +5105,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Uses a compliant physical intervention handle so humans inject gentle on-policy delta corrections without interrupting base execution, paired with a force-aware compliant residual policy updated via DAgger.",
-    "ref_num": 270,
+    "ref_num": 271,
     "cite_key": "s2_32",
     "url": "https://openalex.org/W4415202784"
   },
@@ -5136,7 +5136,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Formulates visual landmark visibility and collision avoidance as forward-invariance constraints in a real-time QP safety filter that minimally modifies base and camera-servo velocities to keep feature scores above threshold.",
-    "ref_num": 240,
+    "ref_num": 241,
     "cite_key": "s2_05",
     "url": "https://doi.org/10.1109/icra55743.2025.11128371"
   },
@@ -5167,7 +5167,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Redundant-sensor GP divergence detector preventing electrothermal SMA artificial-muscle overheating and fire on real soft-robot hardware.",
-    "ref_num": 86,
+    "ref_num": 87,
     "cite_key": "v2_softmuscle_fdr",
     "url": "https://doi.org/10.1109/lcsys.2025.3610637"
   },
@@ -5198,7 +5198,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "MLLM-guided online behavioral repair fixing Apollo traffic-law violations at low per-violation cost.",
-    "ref_num": 262,
+    "ref_num": 263,
     "cite_key": "v2_fixdrive",
     "url": "https://doi.org/10.1109/icse55347.2025.00216"
   },
@@ -5227,7 +5227,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Supervisor-actor framework pairing an automated failure-recovery/rich-language data pipeline with a fine-tuned LLaVA VLM supervisor that outputs detailed corrective language instructions to a T5-conditioned RVT visuomotor actor.",
-    "ref_num": 252,
+    "ref_num": 253,
     "cite_key": "s2_16",
     "url": "https://doi.org/10.1109/icra55743.2025.11127799"
   },
@@ -5258,7 +5258,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Anticipates failure modes and VLM fallback goals at low frequency during nominal operation, then uses calibrated embedding-based semantic safety costs (11 ms) and reach-avoid RRT+MPC planning to synthesize OOD fallback trajectories online.",
-    "ref_num": 242,
+    "ref_num": 243,
     "cite_key": "s2_08",
     "url": "https://openalex.org/W4415201057"
   },
@@ -5287,7 +5287,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Uses hierarchical RL over a hybrid action space combining low-level recovery primitives with temporally extended nominal model-based skills so the recovery policy learns how and when to hand back to a nominal controller.",
-    "ref_num": 249,
+    "ref_num": 250,
     "cite_key": "s2_15",
     "url": "https://doi.org/10.1109/iros60139.2025.11245856"
   },
@@ -5318,7 +5318,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Prompt-optimized zero-shot VLM diagnosing out-of-ODD manipulation failures and generating recovery actions on a 7-DoF Kinova arm.",
-    "ref_num": 259,
+    "ref_num": 260,
     "cite_key": "v2_vlm_promptrecov",
     "url": "https://doi.org/10.23919/acc63710.2025.11107751"
   },
@@ -5349,7 +5349,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Parses a single human video into segments, verifies candidate robot-adapted actions online via an ensemble of sim-pretrained safety Q-functions (SQFs), and backtracks via inverse actions when no sampled action is safe.",
-    "ref_num": 247,
+    "ref_num": 248,
     "cite_key": "s2_14",
     "url": "https://openalex.org/W4414050935"
   },
@@ -5380,7 +5380,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Couples LQR-RRT* with a collision-avoidance CBF and a visibility CBF enforcing t_reach >= t_rot so paths keep the robot within locally sensed free space long enough to detect hidden obstacles.",
-    "ref_num": 237,
+    "ref_num": 238,
     "cite_key": "s2_03",
     "url": "https://doi.org/10.1109/LRA.2025.3552295"
   },
@@ -5411,7 +5411,7 @@
     "eval_type": "Hardware",
     "has_hardware": true,
     "key_mechanism": "Multi-robot shared-control deployment system combining FLOAT (fast online failure detection against expert trajectory pools), adaptive trajectory rewinding to recoverable states, and idle-operator dispatch for post-training.",
-    "ref_num": 269,
+    "ref_num": 270,
     "cite_key": "s2_31",
     "url": "https://doi.org/10.1109/lra.2026.3709635"
   },
@@ -5442,7 +5442,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Pre-imagines a milestone bank of clean future visual states before execution; upon deviation, a recoverability-aware selector enforces a milestone as a fixed visual goal without fine-tuning action weights",
-    "ref_num": 251,
+    "ref_num": 252,
     "cite_key": "shin2026b2ff",
     "url": "https://doi.org/10.48550/arxiv.2606.09258"
   },
@@ -5473,7 +5473,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "VLA-FixBench and VLM-VLA closed-loop diagnostic rollback repairing perception, planning, and control faults on LIBERO and real arms.",
-    "ref_num": 96,
+    "ref_num": 97,
     "cite_key": "v2_vlm_vla_diag",
     "url": "https://openalex.org/W7238643292"
   },
@@ -5502,7 +5502,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Augments a VLA with subtask progress/stop prediction so a VLM anticipates incipient failures at subtask transitions, triggering reverse-delta-action backtracking and Minimum Bayes Risk (MBR) test-time action decoding.",
-    "ref_num": 111,
+    "ref_num": 112,
     "cite_key": "s2_39",
     "url": "https://arxiv.org/abs/2601.02295v2"
   },
@@ -5533,7 +5533,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Post-training certification framework using contract-coupled active boundary discovery and conformal risk control to make three-way Deploy/NoDeploy/Abstain decisions with fail-safe PID/MPC fallback for continuous industrial processes.",
-    "ref_num": 246,
+    "ref_num": 247,
     "cite_key": "s2_12",
     "url": "https://doi.org/10.24963/ijcai.2026/718"
   },
@@ -5564,7 +5564,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Lightweight visual dynamics model monitors rollouts at high frequency and triggers a VLM verifier/corrector only upon threshold crossing",
-    "ref_num": 255,
+    "ref_num": 256,
     "cite_key": "luo2026fdec",
     "url": "https://doi.org/10.1109/lra.2026.3678124"
   },
@@ -5595,7 +5595,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Integrates an offline-trained latent world-model safety critic with a dedicated recovery policy to predict short-horizon Intervention-Requiring (IR) failures and switch to self-recovery during online RL post-training.",
-    "ref_num": 248,
+    "ref_num": 249,
     "cite_key": "e_05",
     "url": "https://arxiv.org/abs/2601.07821v1（2026.01 首发）"
   },
@@ -5626,7 +5626,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Failure-aware VLA correction and recovery framework rescuing missed grasps and dropped objects in LIBERO and real hardware.",
-    "ref_num": 95,
+    "ref_num": 96,
     "cite_key": "v2_flare",
     "url": "https://doi.org/10.48550/arxiv.2608.26645"
   },
@@ -5689,7 +5689,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Hierarchical MPC+CBF visual servoing maintaining continuous-time occlusion-free visibility on a Franka Research 3 arm.",
-    "ref_num": 98,
+    "ref_num": 99,
     "cite_key": "v2_occfree_vs",
     "url": "https://doi.org/10.1109/tcst.2026.3676819"
   },
@@ -5718,7 +5718,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Perturbs real demonstrations inside a generative world model and filters rollouts for task validity, visual coherence, and kinematic safety (120k+ pairs) to fine-tune a VLM that predicts structured failure types and executable delta-trajectory corrections.",
-    "ref_num": 254,
+    "ref_num": 255,
     "cite_key": "s2_38",
     "url": "https://arxiv.org/abs/2603.13528v1"
   },
@@ -5749,7 +5749,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Extends MAPE-K self-adaptation with an LLM reasoner to synthesize recovery plans for unanticipated runtime conditions.",
-    "ref_num": 263,
+    "ref_num": 264,
     "cite_key": "v2_maper",
     "url": "https://doi.org/10.1145/3788550.3794886"
   },
@@ -5780,7 +5780,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Shared-perception dual-agent VLM architecture decoupling high-rate target generation from low-rate hybrid-memory progress monitoring (emitting stop/recovery signals), paired with a semantic-geometric depth verifier and receding-horizon safe planner.",
-    "ref_num": 261,
+    "ref_num": 262,
     "cite_key": "s2_35",
     "url": "https://arxiv.org/abs/2603.10682v1"
   },
@@ -5811,7 +5811,7 @@
     "eval_type": "Sim",
     "has_hardware": false,
     "key_mechanism": "Combines a lightweight intermediate-feature 3D object probe, a kinematic grasp/transport/place failure state machine, and a hierarchical CBF filter to steer frozen VLAs out of repeated failure modes",
-    "ref_num": 112,
+    "ref_num": 113,
     "cite_key": "zhang2026probeact",
     "url": "https://doi.org/10.48550/arxiv.2606.09740"
   },
@@ -5840,7 +5840,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Two-stage teacher-student perceptive locomotion where a masked teacher learns proprioceptive fallback and a depth student predicts Gaussian latent uncertainty with a hysteresis gate to suppress OOD exteroception.",
-    "ref_num": 243,
+    "ref_num": 244,
     "cite_key": "s2_09",
     "url": "https://arxiv.org/abs/2611.18305 / CoRL 2026"
   },
@@ -5871,7 +5871,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "A coding agent explores failures and synthesizes recovery skills in a reconstructed digital twin, then coordinates separate task/recovery policies, VLM scene-restoration verification, and human DAgger escalation across real workstations.",
-    "ref_num": 234,
+    "ref_num": 235,
     "cite_key": "e_03",
     "url": "https://arxiv.org/abs/2610.01178v1（ICLR 2027 在审）"
   },
@@ -5900,7 +5900,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Dual-learning loop that uses RL to learn reactive recovery skills from training failures and then discovers/refines relational symbolic predicates and planning operators so abstract planning proactively avoids failures in unseen long-horizon tasks.",
-    "ref_num": 260,
+    "ref_num": 261,
     "cite_key": "s2_23",
     "url": "https://arxiv.org/abs/2606.18328 / CoRL 2026"
   },
@@ -5931,7 +5931,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Keeps the base VLA frozen while an external VLM infers failure mode/stage and selects a structured reward mask to train sim-to-real residual recovery policies",
-    "ref_num": 256,
+    "ref_num": 257,
     "cite_key": "hu2026recovla",
     "url": "https://doi.org/10.48550/arxiv.2606.09630"
   },
@@ -5993,7 +5993,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Combines a passively compliant soft wrist that safely absorbs contact errors with sequential contact formations and a pre-trained VLM that inspects terminal images/poses to diagnose failures and update recovery skill goals.",
-    "ref_num": 253,
+    "ref_num": 254,
     "cite_key": "s2_18",
     "url": "https://doi.org/10.1109/icra57385.2026.11697325"
   },
@@ -6024,7 +6024,7 @@
     "eval_type": "Mixed",
     "has_hardware": true,
     "key_mechanism": "Event-triggered world-model corrector rolling VLA manipulation back to a heal state and synthesizing corrective trajectories on real hardware.",
-    "ref_num": 113,
+    "ref_num": 114,
     "cite_key": "v2_worldinloop",
     "url": "https://doi.org/10.1007/978-3-032-37083-9_37"
   },
@@ -6053,7 +6053,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "",
-    "ref_num": 271,
+    "ref_num": 272,
     "cite_key": "b_01",
     "url": "https://openalex.org/W7133205794"
   },
@@ -6115,7 +6115,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "",
-    "ref_num": 99,
+    "ref_num": 100,
     "cite_key": "b_03",
     "url": "https://openalex.org/W4414578652"
   },
@@ -6144,7 +6144,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "",
-    "ref_num": 272,
+    "ref_num": 273,
     "cite_key": "e_01",
     "url": "https://arxiv.org/abs/2412.13178v5（2025 年更新版，无正式顶会版）"
   },
@@ -6173,7 +6173,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "",
-    "ref_num": 273,
+    "ref_num": 274,
     "cite_key": "b_04",
     "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1305"
   },
@@ -6236,7 +6236,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "66 safety-augmented RoboTwin scenarios across 5 embodiments measuring cumulative safety cost, risk exposure time, and 4-quadrant safe/unsafe success",
-    "ref_num": 102,
+    "ref_num": 103,
     "cite_key": "lyu2026foresightsafety",
     "url": "https://doi.org/10.1109/iros61738.2026.11777623"
   },
@@ -6296,7 +6296,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "Collects real failure states from SOTA embodied policies on LIBERO to construct 1,000+ recovery benchmarks evaluating spatial, structural, interaction, and topological reasoning",
-    "ref_num": 103,
+    "ref_num": 104,
     "cite_key": "liu2026liberorecover",
     "url": "https://doi.org/10.48550/arxiv.2609.05178"
   },
@@ -6325,7 +6325,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "",
-    "ref_num": 275,
+    "ref_num": 276,
     "cite_key": "b_07",
     "url": "https://openalex.org/W7165682249"
   },
@@ -6385,7 +6385,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": true,
     "key_mechanism": "",
-    "ref_num": 100,
+    "ref_num": 101,
     "cite_key": "b_08",
     "url": "https://openalex.org/W7156368258"
   },
@@ -6416,7 +6416,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "",
-    "ref_num": 101,
+    "ref_num": 102,
     "cite_key": "b_10",
     "url": "https://arxiv.org/abs/2605.12386v3"
   },
@@ -6476,7 +6476,7 @@
     "eval_type": "Offline/Benchmark",
     "has_hardware": false,
     "key_mechanism": "",
-    "ref_num": 274,
+    "ref_num": 275,
     "cite_key": "b_14",
     "url": "https://arxiv.org/abs/2604.18463v2"
   },

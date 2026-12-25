@@ -41,6 +41,9 @@ def main() -> int:
         deep_csv = list(csv.DictReader(f))
     with (args.data_dir / "ec9_corpus_276.csv").open(encoding="utf-8") as f:
         ec9_csv = list(csv.DictReader(f))
+    with (args.data_dir / "stage1_screening_log_2773.csv").open(encoding="utf-8") as f:
+        stage1_log = list(csv.DictReader(f))
+    snapshot = json.loads((args.data_dir / "query_execution_snapshot_2026-12-11.json").read_text(encoding="utf-8"))
 
     deep = [r for r in corpus if r["pool"] == "deep"]
     ec9 = [r for r in corpus if r["pool"] == "ec9"]
@@ -65,6 +68,19 @@ def main() -> int:
     assert s1["unique_records_after_ec1"] - s1["excluded_ec2_to_ec8"] == s1["admitted_deep"] + s1["admitted_ec9"] == 447
     assert sum(s1["excluded_by_rule"].values()) == s1["excluded_ec2_to_ec8"] == 2326
     assert s1["admitted_deep"] + s2["total_admitted"] + s3["admitted"] == 217
+    assert len(stage1_log) == s1["unique_records_after_ec1"] == snapshot["stage1_deduplicated_unique_total"] == 2773
+    log_dec = Counter(r["decision"] for r in stage1_log)
+    log_rules = Counter(r["rule_code"] for r in stage1_log)
+    assert log_dec == Counter({"EXCLUDE": 2326, "QUALIFIED_EC9": 276, "INCLUDE_DEEP": 171})
+    assert (
+        log_rules["EC6"] == s1["excluded_by_rule"]["EC6_ordinary_planning_slam"]
+        and log_rules["EC4"] == s1["excluded_by_rule"]["EC4_non_physical"]
+        and log_rules["EC8"] == s1["excluded_by_rule"]["EC8_task_only_recovery"]
+        and log_rules["EC7"] == s1["excluded_by_rule"]["EC7_offline_only"]
+        and log_rules["EC3"] == s1["excluded_by_rule"]["EC3_surveys"]
+        and log_rules["EC2"] == s1["excluded_by_rule"]["EC2_venue_or_citation"]
+        and log_rules["EC5"] == s1["excluded_by_rule"]["EC5_pure_cyber"]
+    )
 
     assert Counter(r["primary_layer"] for r in corpus) == Counter(summary["by_layer_full"])
     assert Counter(r["primary_layer"] for r in deep) == Counter(summary["by_layer_deep"])

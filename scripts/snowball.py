@@ -80,6 +80,12 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--email", default="", help="Contact email for OpenAlex polite pool")
     ap.add_argument("--delay", type=float, default=0.4, help="Delay between API calls in seconds")
     ap.add_argument("--max-seeds", type=int, default=0, help="Optional cap on number of seeds (0 = all)")
+    ap.add_argument(
+        "--max-forward-per-seed",
+        type=int,
+        default=200,
+        help="Cap on forward citing works fetched per seed (default 200 matching the 2026-12-11 snapshot; 0 = full cursor pagination)",
+    )
     ap.add_argument("--dry-run", action="store_true", help="Load seeds and print summary without calling APIs")
     return ap.parse_args()
 
@@ -132,24 +138,40 @@ def main() -> int:
             if rwid not in seen_wids:
                 backward_new_wids.setdefault(rwid, set()).add(f"back:{wid}")
 
-        # 2. Forward citations (filtered to 2017-2026)
-        params = {
-            "filter": f"cites:{wid},from_publication_date:2017-01-01,to_publication_date:2026-12-11",
-            "select": SELECT_FIELDS,
-            "per-page": "200",
-        }
-        if args.email:
-            params["mailto"] = args.email
-        f_url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
-        f_data = fetch_json(f_url, user_agent=user_agent, delay=args.delay)
-        cites = f_data.get("results") or []
-        forward_raw += len(cites)
-        for cw in cites:
-            cwid = short_wid(cw.get("id", ""))
-            if cwid in seen_wids:
-                continue
-            slot = discovered.setdefault(cwid, {"work": cw, "links": set()})
-            slot["links"].add(f"fwd:{wid}")
+        # 2. Forward citations (filtered to 2017-2026; cursor-paginated up to --max-forward-per-seed, 0 = all)
+        cursor = "*"
+        fetched_for_seed = 0
+        while cursor:
+            per_page = 200
+            if args.max_forward_per_seed > 0:
+                remaining = args.max_forward_per_seed - fetched_for_seed
+                if remaining <= 0:
+                    break
+                per_page = min(200, remaining)
+            params = {
+                "filter": f"cites:{wid},from_publication_date:2017-01-01,to_publication_date:2026-12-11",
+                "select": SELECT_FIELDS,
+                "per-page": str(per_page),
+                "cursor": cursor,
+            }
+            if args.email:
+                params["mailto"] = args.email
+            f_url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
+            f_data = fetch_json(f_url, user_agent=user_agent, delay=args.delay)
+            cites = f_data.get("results") or []
+            if not cites:
+                break
+            forward_raw += len(cites)
+            fetched_for_seed += len(cites)
+            for cw in cites:
+                cwid = short_wid(cw.get("id", ""))
+                if cwid in seen_wids:
+                    continue
+                slot = discovered.setdefault(cwid, {"work": cw, "links": set()})
+                slot["links"].add(f"fwd:{wid}")
+            if args.max_forward_per_seed > 0 and fetched_for_seed >= args.max_forward_per_seed:
+                break
+            cursor = (f_data.get("meta") or {}).get("next_cursor")
 
     # Hydrate unique new backward references in batches of 50
     new_back_list = sorted(set(backward_new_wids) - set(discovered))

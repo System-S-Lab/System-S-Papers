@@ -1,0 +1,212 @@
+{
+  "snapshot_cutoff_date": "2026-12-11",
+  "search_window": "2017-01-01..2026-12-11",
+  "stage1_deduplicated_unique_total": 2773,
+  "initial_five_discipline_queries": [
+    {
+      "query_id": "Q01",
+      "source_api": "OpenAlex",
+      "track": "Robotics",
+      "date_window": "2017-01-01..2026-12-11",
+      "boolean_query": "(\"safety filter\" OR \"safety shield\" OR \"safety guardrail\" OR \"safety specification\" OR \"runtime monitoring\" OR \"runtime verification\" OR \"failure detection\" OR \"anomaly detection\" OR \"control barrier function\" OR \"safety editor\")",
+      "meta_count": 612,
+      "fetched_count": 612,
+      "timestamp_utc": "2026-12-13T18:07:59.480657+00:00",
+      "api_url_template": "https://api.openalex.org/works?filter=primary_location.source.id:S4210217939|S4210169774|S4306420803|S4393918188|S144620930|S4306506823|S73484101|S2764625194,from_publication_date:2017-01-01,to_publication_date:2026-12-11,title_and_abstract.search:%28%22safety%20filter%22%20OR%20%22safety%20shield%22%20OR%20%22safety%20guardrail%22%20OR%20%22safety%20specification%22%20OR%20%22runtime%20monitoring%22%20OR%20%22runtime%20verification%22%20OR%20%22failure%20detection%22%20OR%20%22anomaly%20detection%22%20OR%20%22control%20barrier%20function%22%20OR%20%22safety%20editor%22%29&select=id,doi,title,publication_year,primary_location,authorships,cited_by_count,referenced_works&per-page=100"
+    },
+    {
+      "query_id": "Q02",
+      "source_api": "OpenAlex",
+      "track": "Robotics",
+      "date_window": "2017-01-01..2026-12-11",
+      "boolean_query": "(\"failure prediction\" OR \"risk prediction\" OR \"conformal prediction\" OR \"world model\" OR \"reachability\" OR \"reachable set\" OR \"predictive safety\" OR \"backup controller\" OR \"fail-safe\" OR \"Simplex\" OR \"slip control\") AND (\"safety\" OR \"safe\" OR \"collision\" OR \"hazard\" OR \"failure\")",
+      "meta_count": 850,
+      "fetched_count": 850,
+      "timestamp_utc": "2026-12-13T18:11:59.135306+00:00",
+      "api_url_template": "https://api.openalex.org/works?filter=primary_location.source.id:S4210217939|S4210169774|S4306420803|S4393918188|S144620930|S4306506823|S73484101|S2764625194,from_publication_date:2017-01-01,to_publication_date:2026-12-11,title_and_abstract.search:%28%22failure%20prediction%22%20OR%20%22risk%20prediction%22%20OR%20%22conformal%20prediction%22%20OR%20%22world%20model%22%20OR%20%22reachability%22%20OR%20%22reachable%20set%22%20OR%20%22predictive%20safety%22%20OR%20%22backup%20controller%22%20OR%20%22fail-safe%22%20OR%20%22Simplex%22%20OR%20%22slip%20control%22%29%20AND%20%28%22safety%22%20OR%20%22safe%22%20OR%20%22collision%22%20OR%20%22hazard%22%20OR%20%22failure%22%29&select=id,doi,title,publication_year,primary_location,authorships,cited_by_count,referenced_works&per-page=100"
+    },
+    {
+      "query_id": "Q03",
+      "source_api": "OpenAlex",
+      "track": "Robotics",
+      "date_window": "2017-01-01..2026-12-11",
+      "boolean_query": "(\"active perception\" OR \"visibility-aware\" OR \"occlusion-aware\" OR \"fault-tolerant\" OR \"failure recovery\" OR \"recovery policy\" OR \"fallback\" OR \"backtracking\" OR \"rewind\" OR \"plan repair\" OR \"failure anticipation\" OR \"human-in-the-loop\" OR \"ask for help\" OR \"DAgger\") AND (\"safety\" OR \"safe\" OR \"failure\" OR \"fault\")",
+      "meta_count": 278,
+      "fetched_count": 278,
+      "timestamp_utc": "2026-12-13T18:12:09.118574+00:00",
+      "api_url_template": "https://api.openalex.org/works?filter=primary_location.source.id:S4210217939|S4210169774|S4306420803|S4393918188|S144620930|S4306506823|S73484101|S2764625194,from_publication_date:2017-01-01,to_publication_date:2026-12-11,title_and_abstract.search:%28%22active%20perception%22%20OR%20%22visibility-aware%22%20OR%20%22occlusion-aware%22%20OR%20%22fault-tolerant%22%20OR%20%22failure%20recovery%22%20OR%20%22recovery%20policy%22%20OR%20%22fallback%22%20OR%20%22backtracking%22%20OR%20%22rewind%22%20OR%20%22plan%20repair%22%20OR%20%22failure%20anticipation%22%20OR%20%22human-in-the-loop%22%20OR%20%22ask%20for%20help%22%20OR%20%22DAgger%22%29%20AND%20%28%22safety%22%20OR%20%22safe%22%20OR%20%22failure%22%20OR%20%22fault%22%29&select=id,doi,title,publication_year,primary_location,authorships,cited_by_count,referenced_works&per-page=100"
+    },
+    {
+      "query_id": "Q04",
+      "source_api": "OpenAlex",
+      "track": "Robotics",
+      "date_window": "2017-01-01..2026-12-11",
+      "boolean_query": "(\"safety benchmark\" OR \"red teaming\" OR \"jailbreak\" OR \"hazardous instruction\" OR \"safety constitution\")",
+      "meta_count": 12,
+      "fetched_count": 12,
+      "timestamp_utc": "2026-12-13T18:08:28.442969+00:00",
+      "api_url_template": "https://api.openalex.org/works?filter=primary_location.source.id:S4210217939|S4210169774|S4306420803|S4393918188|S144620930|S4306506823|S73484101|S2764625194,from_publication_date:2017-01-01,to_publication_date:2026-12-11,title_and_abstract.search:%28%22safety%20benchmark%22%20OR%20%22red%20teaming%22%20OR%20%22jailbreak%22%20OR%20%22hazardous%20instruction%22%20OR%20%22safety%20constitution%22%29&select=id,doi,title,publication_year,primary_location,authorships,cited_by_count,referenced_works&per-page=100"
+    },
+    {
+      "query_id": "Q05",
+      "source_api": "OpenAlex",
+      "track": "Control",
+      "date_window": "2017-01-01..2026-12-11",
+      "boolean_query": "(\"safety filter\" OR \"safety shield\" OR \"control barrier function\" OR \"reachability\" OR \"predictive safety\" OR \"Simplex\") AND (\"robot\" OR \"robotic\" OR \"autonomous\" OR \"quadrotor\" OR \"manipulator\" OR \"mobile\")",
+      "meta_count": 91,
+      "fetched_count": 91,
+      "timestamp_utc": "2026-12-13T18:08:30.943035+00:00",
+      "api_url_template": "https://api.openalex.org/works?filter=primary_location.source.id:S184954342|S51360982,from_publication_date:2017-01-01,to_publication_date:2026-12-11,title_and_abstract.search:%28%22safety%20filter%22%20OR%20%22safety%20shield%22%20OR%20%22control%20barrier%20function%22%20OR%20%22reachability%22%20OR%20%22predictive%20safety%22%20OR%20%22Simplex%22%29%20AND%20%28%22robot%22%20OR%20%22robotic%22%20OR%20%22autonomous%22%20OR%20%22quadrotor%22%20OR%20%22manipulator%22%20OR%20%22mobile%22%29&select=id,doi,title,publication_year,primary_location,authorships,cited_by_count,referenced_works&per-page=100"
+    },
+    {
+      "query_id": "Q06",
+      "source_api": "OpenAlex",
+      "track": "AI/SE/Sec",
+      "date_window": "2017-01-01..2026-12-11",
+      "boolean_query": "(\"robot\" OR \"robotic\" OR \"embodied\" OR \"autonomous vehicle\" OR \"UAV\" OR \"quadrotor\" OR \"VLA\" OR \"manipulation\") AND (\"runtime monitoring\" OR \"runtime enforcement\" OR \"runtime verification\" OR \"runtime assurance\" OR \"safety guardrail\" OR \"safety filter\" OR \"safety shield\" OR \"control barrier function\" OR \"physical invariant\" OR \"physical invariants\" OR \"control invariant\" OR \"failure detection\" OR \"anomaly detection\" OR \"safety editor\")",
+      "meta_count": 68,
+      "fetched_count": 68,
+      "timestamp_utc": "2026-12-13T18:12:12.014523+00:00",
+      "api_url_template": "https://api.openalex.org/works?filter=primary_location.source.id:S4363606243|S4306419637|S4306419644|S4210176548|S4306419272|S4210191458|S4306419999|S4363608991|S4393915740|S196139623|S4210233669|S4393917527|S4306421123|S4306420590|S4393917465|S7407086865|S2506189754|S4404663975|S4363608212|S7407085879|S142627899|S8351582,from_publication_date:2017-01-01,to_publication_date:2026-12-11,title_and_abstract.search:%28%22robot%22%20OR%20%22robotic%22%20OR%20%22embodied%22%20OR%20%22autonomous%20vehicle%22%20OR%20%22UAV%22%20OR%20%22quadrotor%22%20OR%20%22VLA%22%20OR%20%22manipulation%22%29%20AND%20%28%22runtime%20monitoring%22%20OR%20%22runtime%20enforcement%22%20OR%20%22runtime%20verification%22%20OR%20%22runtime%20assurance%22%20OR%20%22safety%20guardrail%22%20OR%20%22safety%20filter%22%20OR%20%22safety%20shield%22%20OR%20%22control%20barrier%20function%22%20OR%20%22physical%20invariant%22%20OR%20%22physical%20invariants%22%20OR%20%22control%20invariant%22%20OR%20%22failure%20detection%22%20OR%20%22anomaly%20detection%22%20OR%20%22safety%20editor%22%29&select=id,doi,title,publication_year,primary_location,authorships,cited_by_count,referenced_works&per-page=100"
+    },
+    {
+      "query_id": "Q07",
+      "source_api": "OpenAlex",
+      "track": "AI/SE/Sec",
+      "date_window": "2017-01-01..2026-12-11",
+      "boolean_query": "(\"robot\" OR \"robotic\" OR \"embodied\" OR \"autonomous vehicle\" OR \"UAV\" OR \"VLA\" OR \"manipulation\") AND (\"failure prediction\" OR \"conformal prediction\" OR \"world model\" OR \"reachability\" OR \"failure recovery\" OR \"plan repair\" OR \"ask for help\" OR \"human-in-the-loop\" OR \"safe exploration\") AND (\"safety\" OR \"safe\" OR \"failure\" OR \"hazard\")",
+      "meta_count": 80,
+      "fetched_count": 80,
+      "timestamp_utc": "2026-12-13T18:08:36.039339+00:00",
+      "api_url_template": "https://api.openalex.org/works?filter=primary_location.source.id:S4363606243|S4306419637|S4306419644|S4210176548|S4306419272|S4210191458|S4306419999|S4363608991|S4393915740|S196139623|S4210233669|S4393917527|S4306421123|S4306420590|S4393917465|S7407086865|S2506189754|S4404663975|S4363608212|S7407085879|S142627899|S8351582,from_publication_date:2017-01-01,to_publication_date:2026-12-11,title_and_abstract.search:%28%22robot%22%20OR%20%22robotic%22%20OR%20%22embodied%22%20OR%20%22autonomous%20vehicle%22%20OR%20%22UAV%22%20OR%20%22VLA%22%20OR%20%22manipulation%22%29%20AND%20%28%22failure%20prediction%22%20OR%20%22conformal%20prediction%22%20OR%20%22world%20model%22%20OR%20%22reachability%22%20OR%20%22failure%20recovery%22%20OR%20%22plan%20repair%22%20OR%20%22ask%20for%20help%22%20OR%20%22human-in-the-loop%22%20OR%20%22safe%20exploration%22%29%20AND%20%28%22safety%22%20OR%20%22safe%22%20OR%20%22failure%22%20OR%20%22hazard%22%29&select=id,doi,title,publication_year,primary_location,authorships,cited_by_count,referenced_works&per-page=100"
+    },
+    {
+      "query_id": "Q08",
+      "source_api": "OpenAlex",
+      "track": "AI/SE/Sec",
+      "date_window": "2017-01-01..2026-12-11",
+      "boolean_query": "(\"robot\" OR \"robotic\" OR \"embodied\" OR \"VLA\" OR \"manipulation\") AND (\"safety benchmark\" OR \"red teaming\" OR \"jailbreak\" OR \"hazardous instruction\" OR \"physical safety\")",
+      "meta_count": 45,
+      "fetched_count": 45,
+      "timestamp_utc": "2026-12-13T18:08:38.401496+00:00",
+      "api_url_template": "https://api.openalex.org/works?filter=primary_location.source.id:S4363606243|S4306419637|S4306419644|S4210176548|S4306419272|S4210191458|S4306419999|S4363608991|S4393915740|S196139623|S4210233669|S4393917527|S4306421123|S4306420590|S4393917465|S7407086865|S2506189754|S4404663975|S4363608212|S7407085879|S142627899|S8351582,from_publication_date:2017-01-01,to_publication_date:2026-12-11,title_and_abstract.search:%28%22robot%22%20OR%20%22robotic%22%20OR%20%22embodied%22%20OR%20%22VLA%22%20OR%20%22manipulation%22%29%20AND%20%28%22safety%20benchmark%22%20OR%20%22red%20teaming%22%20OR%20%22jailbreak%22%20OR%20%22hazardous%20instruction%22%20OR%20%22physical%20safety%22%29&select=id,doi,title,publication_year,primary_location,authorships,cited_by_count,referenced_works&per-page=100"
+    },
+    {
+      "query_id": "Q09",
+      "source_api": "arXiv",
+      "track": "arXiv-25-26",
+      "date_window": "2025-01-01..2026-12-11",
+      "boolean_query": "(cat:cs.RO OR cat:cs.AI) AND (all:\"vision-language-action\" OR all:\"embodied agent\" OR all:\"embodied AI\" OR all:\"robotic manipulation\" OR all:\"LLM-controlled robot\") AND (all:\"safety filter\" OR all:\"safety guardrail\" OR all:\"safety benchmark\" OR all:\"red teaming\" OR all:\"failure recovery\" OR all:\"backtracking\" OR all:\"world-action\" OR all:\"safety contract\" OR all:\"safety gate\" OR all:\"success-safety\") AND submittedDate:[202501010000 TO 202612112359]",
+      "meta_count": 422,
+      "fetched_count": 422,
+      "timestamp_utc": "2026-12-13T18:12:43.275186+00:00",
+      "api_url_template": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.RO%20OR%20cat%3Acs.AI%29%20AND%20%28all%3A%22vision-language-action%22%20OR%20all%3A%22embodied%20agent%22%20OR%20all%3A%22embodied%20AI%22%20OR%20all%3A%22robotic%20manipulation%22%20OR%20all%3A%22LLM-controlled%20robot%22%29%20AND%20%28all%3A%22safety%20filter%22%20OR%20all%3A%22safety%20guardrail%22%20OR%20all%3A%22safety%20benchmark%22%20OR%20all%3A%22red%20teaming%22%20OR%20all%3A%22failure%20recovery%22%20OR%20all%3A%22backtracking%22%20OR%20all%3A%22world-action%22%20OR%20all%3A%22safety%20contract%22%20OR%20all%3A%22safety%20gate%22%20OR%20all%3A%22success-safety%22%29%20AND%20submittedDate%3A%5B202501010000%20TO%20202612112359%5D"
+    },
+    {
+      "query_id": "Q10",
+      "source_api": "arXiv",
+      "track": "arXiv-25-26",
+      "date_window": "2025-01-01..2026-12-11",
+      "boolean_query": "cat:cs.RO AND (all:\"failure detection\" OR all:\"failure prediction\" OR all:\"failure recovery\" OR all:\"safe recovery\" OR all:\"safety filter\" OR all:\"safety shield\" OR all:\"runtime enforcement\") AND (all:\"VLA\" OR all:\"imitation learning\" OR all:\"world model\" OR all:\"diffusion policy\" OR all:\"conformal\" OR all:\"LLM agent\" OR all:\"vision-language navigation\") AND submittedDate:[202501010000 TO 202612112359]",
+      "meta_count": 124,
+      "fetched_count": 124,
+      "timestamp_utc": "2026-12-13T18:12:53.268091+00:00",
+      "api_url_template": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO%20AND%20%28all%3A%22failure%20detection%22%20OR%20all%3A%22failure%20prediction%22%20OR%20all%3A%22failure%20recovery%22%20OR%20all%3A%22safe%20recovery%22%20OR%20all%3A%22safety%20filter%22%20OR%20all%3A%22safety%20shield%22%20OR%20all%3A%22runtime%20enforcement%22%29%20AND%20%28all%3A%22VLA%22%20OR%20all%3A%22imitation%20learning%22%20OR%20all%3A%22world%20model%22%20OR%20all%3A%22diffusion%20policy%22%20OR%20all%3A%22conformal%22%20OR%20all%3A%22LLM%20agent%22%20OR%20all%3A%22vision-language%20navigation%22%29%20AND%20submittedDate%3A%5B202501010000%20TO%20202612112359%5D"
+    }
+  ],
+  "expansion_se_fm_control_eccv_queries": [
+    {
+      "query_id": "Q11",
+      "source_api": "OpenAlex",
+      "track": "SE Expansion (ICSE, SEAMS)",
+      "date_window": "2017-01-01..2026-12-11",
+      "source_ids": "S4210203175|S7407089182|S4306420913",
+      "boolean_query": "(\"robot\" OR \"robotic\" OR \"autonomous\" OR \"UAV\" OR \"quadrotor\" OR \"manipulator\" OR \"embodied\" OR \"VLA\" OR \"cyber-physical\") AND (\"runtime verification\" OR \"runtime monitoring\" OR \"runtime enforcement\" OR \"safety specification\" OR \"safety contract\" OR \"safety assurance\" OR \"safety guardrail\" OR \"failure detection\" OR \"failure recovery\" OR \"self-adaptation\" OR \"safety shield\")",
+      "meta_count": 48,
+      "fetched_count": 48,
+      "timestamp_utc": "2026-12-14T06:21:36.173712+00:00"
+    },
+    {
+      "query_id": "Q12a",
+      "source_api": "OpenAlex",
+      "track": "Formal Methods (HSCC)",
+      "date_window": "2017-01-01..2026-12-11",
+      "source_ids": "S4306419516|S7407086960",
+      "boolean_query": "(\"robot\" OR \"robotic\" OR \"autonomous\" OR \"UAV\" OR \"quadrotor\" OR \"manipulator\" OR \"embodied\" OR \"VLA\" OR \"cyber-physical\") AND (\"safety filter\" OR \"safety shield\" OR \"safety guardrail\" OR \"runtime verification\" OR \"runtime monitoring\" OR \"runtime enforcement\" OR \"control barrier function\" OR \"Hamilton-Jacobi\" OR \"reachable set\" OR \"safety assurance\" OR \"safety specification\" OR \"failure detection\" OR \"failure recovery\" OR \"safety benchmark\" OR \"red teaming\")",
+      "meta_count": 12,
+      "fetched_count": 12,
+      "timestamp_utc": "2026-12-14T06:21:37.856217+00:00"
+    },
+    {
+      "query_id": "Q12b",
+      "source_api": "OpenAlex",
+      "track": "LNCS -> CAV/TACAS/FM/RV/ECCV",
+      "date_window": "2017-01-01..2026-12-11",
+      "source_ids": "S106296714|S4306417953|S4306420808|S4306418318",
+      "boolean_query": "(\"robot\" OR \"robotic\" OR \"autonomous\" OR \"UAV\" OR \"quadrotor\" OR \"manipulator\" OR \"embodied\" OR \"VLA\" OR \"cyber-physical\") AND (\"safety filter\" OR \"safety shield\" OR \"safety guardrail\" OR \"runtime verification\" OR \"runtime monitoring\" OR \"runtime enforcement\" OR \"control barrier function\" OR \"Hamilton-Jacobi\" OR \"reachable set\" OR \"safety assurance\" OR \"safety specification\" OR \"failure detection\" OR \"failure recovery\" OR \"safety benchmark\" OR \"red teaming\")",
+      "meta_count": 219,
+      "fetched_count": 219,
+      "timestamp_utc": "2026-12-14T06:21:45.596117+00:00"
+    },
+    {
+      "query_id": "Q13a",
+      "source_api": "OpenAlex",
+      "track": "Control Journals (TCST, L-CSS)",
+      "date_window": "2017-01-01..2026-12-11",
+      "source_ids": "S133363738|S4306422535",
+      "boolean_query": "(\"robot\" OR \"robotic\" OR \"robotics\" OR \"manipulator\" OR \"quadrotor\" OR \"UAV\" OR \"drone\" OR \"quadruped\" OR \"humanoid\" OR \"autonomous vehicle\" OR \"autonomous driving\" OR \"mobile robot\" OR \"embodied\" OR \"VLA\") AND (\"safety filter\" OR \"safety shield\" OR \"control barrier function\" OR \"Hamilton-Jacobi\" OR \"reachable set\" OR \"backup controller\" OR \"runtime assurance\" OR \"fault-tolerant control\" OR \"safety-critical control\" OR \"predictive safety\" OR \"failure recovery\")",
+      "meta_count": 85,
+      "fetched_count": 85,
+      "timestamp_utc": "2026-12-14T06:21:48.528690+00:00"
+    },
+    {
+      "query_id": "Q13b",
+      "source_api": "OpenAlex",
+      "track": "Control Conf. (CDC, ACC)",
+      "date_window": "2017-01-01..2026-12-11",
+      "source_ids": "S4210221977|S4210168941",
+      "boolean_query": "(\"robot\" OR \"robotic\" OR \"robotics\" OR \"manipulator\" OR \"quadrotor\" OR \"UAV\" OR \"drone\" OR \"quadruped\" OR \"humanoid\" OR \"autonomous vehicle\" OR \"autonomous driving\" OR \"mobile robot\" OR \"embodied\" OR \"VLA\") AND (\"safety filter\" OR \"safety shield\" OR \"control barrier function\" OR \"Hamilton-Jacobi\" OR \"reachable set\" OR \"backup controller\" OR \"runtime assurance\" OR \"fault-tolerant control\" OR \"safety-critical control\" OR \"predictive safety\" OR \"failure recovery\")",
+      "meta_count": 181,
+      "fetched_count": 181,
+      "timestamp_utc": "2026-12-14T06:21:53.535509+00:00"
+    }
+  ],
+  "lncs_crossref_disambiguation": {
+    "total_resolved_records": 559,
+    "by_resolved_venue": {
+      "other": 559
+    }
+  },
+  "stage2_bidirectional_snowballing": {
+    "round1": {
+      "backward_raw": 6241,
+      "backward_unique_new": 4201,
+      "forward_raw": 9234,
+      "admitted": 37
+    },
+    "round2": {
+      "backward_raw": 1605,
+      "backward_unique_new": 934,
+      "forward_raw": 5187,
+      "admitted": 3
+    },
+    "round3": {
+      "backward_raw": 148,
+      "backward_unique_new": 69,
+      "forward_raw": 205,
+      "admitted": 0
+    },
+    "total_admitted": 40
+  },
+  "stage3_proceedings_toc_scan": {
+    "admitted": 6,
+    "venues_scanned": [
+      "ICSE 2026",
+      "IEEE RA-L 2025",
+      "RSS 2025",
+      "CoRL 2026",
+      "IJCAI 2026",
+      "IROS 2026"
+    ]
+  }
+}
